@@ -1,11 +1,11 @@
 {
  "riesgo_pais": {
-  "valor": 1067,
-  "fecha": "2026-11-26"
+  "valor": 960,
+  "fecha": "2026-11-27"
  },
  "mep": {
   "valor": 1661.9,
-  "fecha": "2026-11-27"
+  "fecha": "2026-11-29"
  },
  "inflacion": {
   "valor": 2.2,
@@ -214,28 +214,28 @@
    "nombre": "YPF (ADR)",
    "precio": 31.85,
    "entrada": [
-    32.5,
-    34
+    31.5,
+    33
    ],
-   "stop": 30.5,
+   "stop": 29.5,
    "obj": [
-    38.5,
-    43.5
+    36.5,
+    40
    ],
-   "estado": "Debajo de la zona, sobre el stop: esperar confirmación",
-   "nivel": "w"
+   "estado": "Dentro de la zona de entrada",
+   "nivel": "g"
   },
   {
    "nombre": "GGAL (ADR)",
    "precio": 28.08,
    "entrada": [
-    25.5,
-    27
+    26,
+    27.5
    ],
    "stop": 24,
    "obj": [
-    29.5,
-    33
+    31,
+    34
    ],
    "estado": "Encima de la zona: esperar",
    "nivel": "w"
@@ -244,22 +244,22 @@
    "nombre": "CEDEAR SPY (nivel del S&P 500)",
    "precio": 7297.49,
    "entrada": [
-    6950,
-    7150
+    7000,
+    7200
    ],
-   "stop": 6750,
+   "stop": 6800,
    "obj": [
-    7500,
-    7750
+    7600,
+    7800
    ],
    "estado": "Encima de la zona: esperar",
    "nivel": "w"
   }
  ],
- "actualizado": "27/11/2026 19:39",
+ "actualizado": "29/11/2026 10:45",
  "errores": [],
  "ccl": {
   "valor": 1751.3,
-  "fecha": "2026-11-27"
+  "fecha": "2026-11-29"
  }
 }
