@@ -1,5 +1,34 @@
 [
  {
+  "fecha": "2026-11-29",
+  "titulo": "Revisión semanal: alivio en bonos y Wall Street, y un ajuste chico en la cartera",
+  "texto": "El riesgo país tocó cerca de 1.100 el martes y cerró la semana en 960 (−10%), con los globales subiendo alrededor de 5% gracias a Brasil y a las leyes que avanzaron en el Congreso; el GD35 rinde 13,2% y el GD30 15,1%. En noviembre igual sube 22% y siguen las dudas sobre reservas y los pagos de 2027. El S&P 500 ganó 5,6% (mejor semana desde abril de 2025) con los chips a la cabeza, pero la inflación núcleo de 3,3% deja casi segura una suba de tasas de la Fed el 9/12 y la tasa a 10 años está en 4,94%.",
+  "impacto": "La cartera cambia apenas: SPY baja a 49% y renta fija sube a 26% para que el peor año estimado quede dentro del límite de −35%. Las ideas siguen igual, salvo Intuitive Surgical, que pasa a \"Comprar de a poco\" por sus rebajas de precio. En tu próximo aporte comprá el bloque más alejado de su objetivo: si venías alineado, probablemente sea renta fija (ONs de YPF, Pampa, Vista o TGS).",
+  "alerta": true,
+  "fuentes": [
+   {
+    "titulo": "Ámbito: el riesgo país cayó 10% y perforó los 1.000 puntos (27/11/2026)",
+    "url": "https://www.ambito.com/finanzas/los-bonos-dolares-rebotan-sintonia-la-region-la-antesala-la-ultima-rueda-semanal-n6349980"
+   },
+   {
+    "titulo": "El Cronista: los bonos rebotaron hasta 4% y el riesgo país cayó a 960 (27/11/2026)",
+    "url": "https://www.cronista.com/finanzas-mercados/el-riesgo-pais-baja-pero-noviembre-los-devolvio-a-la-zona-de-1000-puntos-y-encendio-las-dudas-sobre-2027/"
+   },
+   {
+    "titulo": "Mercados Argentina: GD35, precio y TIR al 27/11/2026",
+    "url": "https://mercadosargentina.com.ar/activos/gd35"
+   },
+   {
+    "titulo": "AP: la mejor semana de Wall Street en más de un año (27/11/2026)",
+    "url": "https://www.post-gazette.com/business/personal-finance/stock-markets-today-november-27-2026-2KMWD23HNN7BAM2FQEDY3KOQKU/"
+   },
+   {
+    "titulo": "The Glass Desk: revisión semanal del mercado (27/11/2026)",
+    "url": "https://theglassdesk.substack.com/p/weekly-market-review-nov-27-2026"
+   }
+  ]
+ },
+ {
   "fecha": "2026-11-27",
   "titulo": "Riesgo país perfora los 1.000 y Wall Street rebota",
   "texto": "Los bonos globales rebotaron hasta 3% y el riesgo país cerró en 984 puntos, cerca de 7,8% abajo, después de tocar 946 en el día; los ADRs subieron hasta 5%, con Galicia +5,3%, ayudados por el aire que dio Brasil (Ibovespa +6%) tras la designación de un banquero como ministro de Hacienda. El Merval cayó 1,3% en pesos pero subió 2,4% en dólares, y el oficial bajó a $1.620 en el Nación. En una rueda corta por Black Friday, el S&P 500 subió cerca de 1,6% y el Nasdaq 100 casi 2,7%, con rebote en chips (ASML y TSMC en alza), mientras la tasa a 10 años quedó en 4,89% y el Brent subió hacia US$96 por ataques a petroleros en Ormuz.",
