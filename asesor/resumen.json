@@ -1,5 +1,26 @@
 [
  {
+  "fecha": "2026-11-30",
+  "titulo": "Riesgo país vuelve a 993 y Wall Street cierra noviembre en baja",
+  "texto": "El riesgo país subió 33 puntos (+3,4%) a 993 y terminó noviembre con una suba de 25%, aunque los ADRs rebotaron (YPF +4%, Galicia +4%, Edenor +9,5%) y el S&P Merval ganó 2,2%. El dólar mayorista tocó un nuevo máximo nominal de $1.610, mientras el MEP quedó en $1.658 y el CCL en $1.749, y el BCRA compró US$112 millones. En Wall Street, el S&P 500 subió 0,65% a 7.345 y el Nasdaq 1,45% con el rebote de Alphabet, pero el mes cerró con una baja de alrededor de 3%. La tasa a 10 años sigue en 4,94% y el mercado da por hecha una suba de la Fed el 9/12.",
+  "impacto": "No cambia nada: seguí con el aporte de diciembre según la revisión del domingo. La táctica de YPF sigue dentro de su zona de entrada; ojo esta semana con la declaración de Jensen Huang en el Congreso (Nvidia sigue en observación) y el dato de empleo del viernes.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "Infobae: el riesgo país volvió a acercarse a los 1.000 puntos (30/11/2026)",
+    "url": "https://www.infobae.com/economia/2026/11/30/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-subieron-las-acciones-argentinas-en-wall-street/"
+   },
+   {
+    "titulo": "Infobae: Wall Street encadenó dos alzas pero cerró su peor mes desde marzo (30/11/2026)",
+    "url": "https://www.infobae.com/estados-unidos/2026/11/30/wall-street-encadeno-dos-alzas-con-el-rebote-de-alphabet-y-anthropic-pero-el-sp-500-cerro-noviembre-con-su-peor-mes-desde-marzo/"
+   },
+   {
+    "titulo": "Motley Fool: Stock Market Today, Nov. 30 (30/11/2026)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+   }
+  ]
+ },
+ {
   "fecha": "2026-11-29",
   "titulo": "Revisión semanal: alivio en bonos y Wall Street, y un ajuste chico en la cartera",
   "texto": "El riesgo país tocó cerca de 1.100 el martes y cerró la semana en 960 (−10%), con los globales subiendo alrededor de 5% gracias a Brasil y a las leyes que avanzaron en el Congreso; el GD35 rinde 13,2% y el GD30 15,1%. En noviembre igual sube 22% y siguen las dudas sobre reservas y los pagos de 2027. El S&P 500 ganó 5,6% (mejor semana desde abril de 2025) con los chips a la cabeza, pero la inflación núcleo de 3,3% deja casi segura una suba de tasas de la Fed el 9/12 y la tasa a 10 años está en 4,94%.",
