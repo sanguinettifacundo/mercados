@@ -1,5 +1,26 @@
 [
  {
+  "fecha": "2026-12-01",
+  "titulo": "Riesgo país pasa los 1.000 un rato y cierra en 968",
+  "texto": "El riesgo país arrancó el día por encima de 1.000 puntos (máximo de 1.022) pero los bonos rebotaron al cierre y terminó en 968, 25 puntos (-2,5%) por debajo de ayer. Las acciones locales no acompañaron: el Merval cayó 2,1% en pesos, con BBVA -7% y Globant -7% en Nueva York, aunque YPF ganó 4%. El dólar mayorista subió $7 a un nuevo máximo nominal de $1.617, con el MEP cerca de $1.657 y el CCL en $1.754, y el BCRA no compró divisas. En Wall Street, el S&P 500 subió 0,8% a 7.405 y el Nasdaq 1,3% de la mano de los chips, mientras el petróleo WTI rebotó cerca de 5% tras la fuerte caída de ayer.",
+  "impacto": "No cambia nada: el aporte de diciembre sigue según la revisión del domingo y la táctica de YPF sigue dentro de su zona. Lo que mira el mercado ahora es el dato de empleo del viernes y la Fed del 9/12, donde se descuenta una suba de tasas.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "Infobae: el riesgo país cerró a la baja tras superar los 1.000 puntos (01/12/2026)",
+    "url": "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-cerro-a-la-baja-tras-superar-los-1000-puntos-el-dolar-subio-por-segundo-dia-y-cayeron-las-acciones-argentinas/"
+   },
+   {
+    "titulo": "Motley Fool: Stock Market Today, Dec. 1 (01/12/2026)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+   },
+   {
+    "titulo": "JournalArta: S&P 500 rebound faces test as yields and oil climb (01/12/2026)",
+    "url": "https://journalarta.com/en/2026/12/01/sp-500-rebound-faces-test-as-yields-and-oil-climb/"
+   }
+  ]
+ },
+ {
   "fecha": "2026-11-30",
   "titulo": "Riesgo país vuelve a 993 y Wall Street cierra noviembre en baja",
   "texto": "El riesgo país subió 33 puntos (+3,4%) a 993 y terminó noviembre con una suba de 25%, aunque los ADRs rebotaron (YPF +4%, Galicia +4%, Edenor +9,5%) y el S&P Merval ganó 2,2%. El dólar mayorista tocó un nuevo máximo nominal de $1.610, mientras el MEP quedó en $1.658 y el CCL en $1.749, y el BCRA compró US$112 millones. En Wall Street, el S&P 500 subió 0,65% a 7.345 y el Nasdaq 1,45% con el rebote de Alphabet, pero el mes cerró con una baja de alrededor de 3%. La tasa a 10 años sigue en 4,94% y el mercado da por hecha una suba de la Fed el 9/12.",
