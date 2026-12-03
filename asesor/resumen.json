@@ -1,5 +1,30 @@
 [
  {
+  "fecha": "2026-12-03",
+  "titulo": "Riesgo país toca 1.054 y cierra en 979; acciones argentinas caen",
+  "texto": "El riesgo país abrió en 1.054 puntos pero los bonos se dieron vuelta y cerró en torno a 979, 17 menos que ayer (-1,7%). Las acciones no acompañaron: el Merval cayó entre 2,2% y 2,7% en pesos y en Nueva York bajaron Telecom (-6%), YPF (-4,9%) y Supervielle (-4,3%), con el mayorista en $1.618 (máximo nominal del año), el MEP cerca de $1.658, el CCL en $1.756 y compras del BCRA por US$61 millones. En Wall Street el S&P 500 terminó casi plano (+0,06%, 7.406) y el Nasdaq subió 0,34%: Nvidia cayó 0,8% mientras Jensen Huang declaraba en el Senado, pero el índice de semiconductores ganó 3,9%. La tasa a 10 años siguió en 5,08% y el petróleo cayó 3% por más inventarios en EE.UU.",
+  "impacto": "No cambia nada: el aporte de diciembre sigue según la revisión del domingo. YPF se acercó a su zona de entrada táctica, GGAL sigue dentro de la suya y Nvidia continúa en observación.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "Infobae: el riesgo país se alejó de los 1.000 y las acciones cayeron hasta 6% (03/12/2026)",
+    "url": "https://www.infobae.com/economia/2026/12/03/jornada-financiera-el-riesgo-pais-se-alejo-de-los-1000-puntos-y-las-acciones-argentinas-cayeron-hasta-6-en-wall-street/"
+   },
+   {
+    "titulo": "Diario Huarpe: rueda volátil para los bonos y baja del riesgo país (03/12/2026)",
+    "url": "https://www.diariohuarpe.com/nota/los-bonos-argentinos-tuvieron-una-rueda-volatil-y-el-riesgo-pais-volvio-a-bajar-202612315330"
+   },
+   {
+    "titulo": "Yahoo Finance: Stock market today, jueves 3 de diciembre",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+   },
+   {
+    "titulo": "Rallies: Wall Street cierra mixto mientras Huang declara y suben los chips",
+    "url": "https://rallies.ai/news/us-stocks-shuffle-to-mixed-close-as-huang-testifies-chips-jump-ff51403e313b254c"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-02",
   "titulo": "Riesgo país vuelve a rozar los 1.000; Wall Street plano",
   "texto": "El riesgo país subió 28 puntos (+2,9%) y cerró en 996, con caídas de los bancos: GGAL -2,2%, Macro y BBVA -2,9% en Nueva York, y el Merval bajó 0,6% en pesos. Milei aseguró que no habrá default con los vencimientos de 2027 y el BID anunció un programa de US$6.000 millones para el año próximo. El dólar mayorista aflojó $2 a $1.615, el MEP quedó en $1.653 y el CCL en $1.746, y el BCRA compró US$38 millones. En Wall Street el S&P 500 terminó prácticamente plano (-0,04%, 7.401), el Nasdaq cayó 0,45% por la presión sobre Nvidia tras la declaración de Jensen Huang en el Congreso, la tasa a 10 años subió a 5,08% y el petróleo ganó 1,2%.",
