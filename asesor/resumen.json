@@ -1,5 +1,30 @@
 [
  {
+  "fecha": "2026-12-04",
+  "titulo": "Riesgo país baja a 923; Wall Street cae por chips",
+  "texto": "Argentina fue a contramano del mundo: el riesgo país bajó 61 puntos (-6,2%) a 923, los Globales subieron hasta 2,8% (GD35) y el Merval ganó 2,5% en pesos, con Supervielle +8,7%, Galicia +4,2% (US$27,41) e YPF +2,2% en Nueva York. El mayorista tocó otro máximo nominal en $1.621, el MEP quedó cerca de $1.659, el CCL en $1.751 y el BCRA compró US$30 millones (US$241 millones en la semana). En Wall Street el S&P 500 cayó 1,5% (7.297) y el Nasdaq 2,4%, arrastrados por Nvidia (-7,8%), Broadcom y AMD tras un informe de que OpenAI no llega a sus metas de ingresos; TSMC cedió cerca de 3% y ASML unos 4%. EE.UU. perdió 6.000 empleos en noviembre, lo que bajó la tasa a 10 años a 5,01%, y el Brent cayó 1,4% a US$91,6.",
+  "impacto": "No cambia nada: el aporte de diciembre sigue según la revisión del domingo, y la baja de TSMC y ASML es una oportunidad para comprarlas en los aportes, como ya dice el plan. GGAL salió por arriba de su zona de entrada táctica, YPF sigue dentro de la suya y Nvidia continúa en observación.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "Infobae: el riesgo país bajó con fuerza y las acciones argentinas rebotaron (04/12/2026)",
+    "url": "https://www.infobae.com/economia/2026/12/04/jornada-financiera-el-riesgo-pais-bajo-con-fuerza-y-las-acciones-argentinas-rebotaron-hasta-8-en-wall-street/"
+   },
+   {
+    "titulo": "A24: el riesgo país cayó a 923 puntos y repuntaron los bonos (04/12/2026)",
+    "url": "https://www.a24.com/economia/el-riesgo-pais-cayo-923-puntos-repuntaron-los-bonos-y-las-acciones-argentinas-subieron-wall-street-n1622965"
+   },
+   {
+    "titulo": "AP Closing Bell: caídas de Nvidia y otras de IA borran la ganancia semanal (04/12/2026)",
+    "url": "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+   },
+   {
+    "titulo": "24/7 Wall St.: Taiwan Semiconductor cae 3% por el informe sobre OpenAI (04/12/2026)",
+    "url": "https://247wallst.com/investing/2026/12/04/trump-heads-to-tsmcs-arizona-plant-today-taiwan-semiconductor-slides-3-as-a-report-on-openais-revenue-rattles-chip-stocks/"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-03",
   "titulo": "Riesgo país toca 1.054 y cierra en 979; acciones argentinas caen",
   "texto": "El riesgo país abrió en 1.054 puntos pero los bonos se dieron vuelta y cerró en torno a 979, 17 menos que ayer (-1,7%). Las acciones no acompañaron: el Merval cayó entre 2,2% y 2,7% en pesos y en Nueva York bajaron Telecom (-6%), YPF (-4,9%) y Supervielle (-4,3%), con el mayorista en $1.618 (máximo nominal del año), el MEP cerca de $1.658, el CCL en $1.756 y compras del BCRA por US$61 millones. En Wall Street el S&P 500 terminó casi plano (+0,06%, 7.406) y el Nasdaq subió 0,34%: Nvidia cayó 0,8% mientras Jensen Huang declaraba en el Senado, pero el índice de semiconductores ganó 3,9%. La tasa a 10 años siguió en 5,08% y el petróleo cayó 3% por más inventarios en EE.UU.",
