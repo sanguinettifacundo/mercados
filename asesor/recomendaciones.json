@@ -1,6 +1,6 @@
 {
- "revision": "2026-11-29",
- "proxima_revision": "2026-12-06",
+ "revision": "2026-12-06",
+ "proxima_revision": "2026-12-13",
  "perfil": {
   "aporte_ars": 100000,
   "horizonte": "Más de 30 años",
@@ -9,21 +9,21 @@
   "experiencia": "Intermedia: ya compró CEDEARs o bonos"
  },
  "mercado": {
-  "fecha": "2026-11-29",
-  "bajada": "Semana de alivio: el riesgo país bajó 10% y Wall Street tuvo su mejor semana desde abril de 2025, aunque noviembre sigue siendo un mes malo para Argentina.",
+  "fecha": "2026-12-06",
+  "bajada": "Semana de idas y vueltas: el riesgo país pasó los 1.000 puntos dos veces y terminó en 923, y Wall Street quedó plana porque la caída de los chips del viernes borró las subas.",
   "argentina": [
-   "El riesgo país tocó cerca de 1.100 puntos el martes 24/11 (máximo desde octubre de 2025) y cerró el viernes en 960, unos 10% abajo en la semana. Igual sube cerca de 22% en noviembre: arrancó el mes en 787.",
-   "Los bonos globales subieron alrededor de 5% en la semana. El GD35 cerró en unos US$67,7 (MEP) con TIR de 13,2% y el GD30 rinde 15,1%: la curva invertida muestra que el mercado teme más por los pagos cercanos a las elecciones de 2027.",
-   "Ayudaron Brasil (el nuevo ministro de Hacienda de Lula entusiasmó al mercado) y el Congreso: Diputados aprobó el Presupuesto 2027 y la reforma de la Carta Orgánica del BCRA, y el Senado votó suspender las PASO. Siguen los problemas de fondo: reservas que no crecen (unos US$48.700 millones), dos trimestres seguidos de caída del PBI y unos US$21.400 millones de vencimientos en 2027.",
-   "La inflación de octubre fue 2,2% (26,3% en el año). El MEP cerró cerca de $1.662 y el CCL de $1.751. El Merval subió 4,6% en dólares en la semana, pero YPF todavía pierde más de 25% en noviembre."
+   "El riesgo país superó los 1.000 puntos en el día el martes y el jueves (llegó a 1.054), pero el viernes cayó 6% y cerró en 923, su menor nivel desde el 19/11 y unos 4% menos que la semana anterior (960).",
+   "El GD30 cerró en US$52,9 con TIR de 13,35% (15,1% una semana antes) y el GD35 subió 3% el viernes, con una TIR que estimamos cerca de 12,8%. La curva sigue invertida: el AO27 rinde 3,4% y el AO28 20,5%, o sea que el mercado confía en los pagos previos a las elecciones de 2027 y desconfía de los posteriores.",
+   "Para el pago de US$4.370 millones del 9/1 el Gobierno junta fondos de organismos y del FMI, préstamos de CAF y Fonplata, la venta de AySA y compras de dólares al BCRA, y el BID anunció un programa de US$6.000 millones para 2027. Milei aseguró que no habrá default. Igual, los vencimientos de 2027 rondan US$26.000 millones y el mercado duda.",
+   "Las reservas están en unos US$49.250 millones y el BCRA compró cerca de US$240 millones en la semana. El mayorista marcó un récord nominal de $1.621, con el MEP en $1.657 y el CCL en $1.752. La inflación de octubre fue 2,2%; el dato de noviembre se conoce a mediados de diciembre."
   ],
   "mundo": [
-   "El S&P 500 subió 5,6% en la semana corta por Acción de Gracias y cerró en 7.297; el Nasdaq ganó 6,7%. Todos los sectores subieron y los semiconductores lideraron (+9% a +10%), pero el índice sigue 6,7% debajo de su récord del 6/10.",
-   "La inflación PCE núcleo de octubre dio 3,3% interanual, más de lo esperado, y el PBI del tercer trimestre se corrigió a 4,3% anual. El mercado da casi por segura una suba de tasas de la Fed el 9/12; la tasa a 10 años cerró en 4,94%.",
-   "Nvidia reincorporó a Jensen Huang, pero S&P puso su calificación en revisión negativa por gobierno corporativo y Huang declara ante el Congreso el 1 y el 3 de diciembre.",
-   "EE.UU. propuso nuevos aranceles a 14 socios (hasta 20% para China) que no rigen antes de fines de enero, y los chips quedaron afuera. El Brent cerró cerca de US$90, muy volátil por el conflicto con Irán y los ataques en Ormuz."
+   "El S&P 500 cerró en 7.297, prácticamente igual que la semana anterior: el jueves estaba en 7.406, pero el viernes cayó 1,5% y el Nasdaq 2,4% después de un informe del Wall Street Journal de que OpenAI no llega a sus metas de ingresos del cuarto trimestre. Nvidia (−7,8%), Broadcom y AMD (−8%) lideraron la baja y el índice de semiconductores perdió 6,4% en el día.",
+   "En noviembre EE.UU. perdió 6.000 empleos, cuando se esperaba que creara 90.000. La tasa a 10 años bajó de 5,07% a 5,01%. El mercado sigue esperando una suba de 0,25 puntos de la Fed el miércoles 9/12, pero redujo las apuestas a una suba mayor y a más subas en 2027.",
+   "Jensen Huang declaró ante el Senado: reconoció por primera vez que hay chips de Nvidia que llegan de contrabando a China, el Departamento de Justicia le mandó citaciones (aunque la empresa no es el blanco de la investigación) y S&P mantiene su calificación en revisión negativa.",
+   "El Brent bajó a cerca de US$91,6 con más inventarios en EE.UU. El lunes 7/12 Eli Lilly presenta su estrategia de investigación y de uso de la caja en su Innovation Day."
   ],
-  "lectura": "El rebote no cambia el plan: seguí comprando un bloque por mes. Este mes subimos renta fija a 26% (las tasas en dólares están altas y la cartera queda dentro del límite de caída), así que si venís alineado, el próximo aporte probablemente vaya a ONs."
+  "lectura": "Nada de esta semana cambia el plan: comprá el bloque más alejado de su objetivo. Si venís alineado, el aporte de diciembre va a renta fija (ONs); si te toca el bloque de ideas, TSMC y ASML quedaron más baratas después de la baja de los chips."
  },
  "cartera": [
   {
@@ -94,8 +94,8 @@
    "tag": "Núcleo",
    "nivel": "g",
    "parrafos": [
-    "Fundamental: 500 empresas grandes de EE.UU. y la base de cualquier plan de retiro. La economía sigue fuerte (PBI del tercer trimestre a 4,3% anual), pero la inflación núcleo de 3,3% empuja a la Fed a subir tasas en diciembre, y eso presiona sobre una valuación todavía alta y concentrada en tecnología.",
-    "Técnico: cerró en 7.297 el 27/11 (SPY en US$728), después de rebotar 5,6% desde el piso de 6.910. Está apenas debajo de la media de 200 ruedas (7.354) y bastante debajo de la de 50 (7.596), con RSI de 45: tendencia lateral. Soporte en 6.900–7.000 y resistencia en 7.350–7.600. Para un aporte mensual no hace falta esperar un precio.",
+    "Fundamental: 500 empresas grandes de EE.UU. y la base de cualquier plan de retiro. La economía da señales mixtas: el PBI del tercer trimestre creció 4,3% anual, pero en noviembre se perdieron 6.000 empleos. La Fed igual subiría las tasas el 9/12 porque la inflación núcleo está en 3,3%, y la caída del viernes mostró que el mercado sigue muy concentrado en las empresas de IA.",
+    "Técnico: cerró en 7.297 el 4/12 (SPY en US$728), igual que una semana antes. Está debajo de las medias de 200 ruedas (7.367) y de 50 (7.561), con RSI de 45: tendencia lateral. Soporte en 6.900–7.000 y resistencia en 7.400–7.600. Para un aporte mensual no hace falta esperar un precio.",
     "Por qué CEDEAR: lo comprás en pesos desde un broker argentino y su precio sigue al dólar CCL. No necesitás comprar dólares antes ni sacar plata del país."
    ]
   },
@@ -104,8 +104,8 @@
    "tag": "Núcleo",
    "nivel": "g",
    "parrafos": [
-    "Fundamental: empresas de Europa, Japón y Australia, con una valuación más baja que el S&P 500. Te protege si EE.UU. rinde menos durante una década, como pasó entre 2000 y 2009. Los aranceles propuestos por EE.UU. (15% para la Unión Europea) son un riesgo a seguir, pero no rigen antes de fines de enero.",
-    "Técnico: EFA cerró en US$100,5, 7,6% debajo de su máximo y debajo de sus medias de 50 y 200 ruedas (cerca de 103): tendencia bajista de corto plazo con RSI neutral (46). Para el largo plazo se compra de forma periódica; verificá que el CEDEAR tenga buen volumen o usá EEM como alternativa."
+    "Fundamental: empresas de Europa, Japón y Australia, con una valuación más baja que el S&P 500 y menos peso de las tecnológicas, lo que ayudó en la baja de los chips del viernes. Te protege si EE.UU. rinde menos durante una década, como pasó entre 2000 y 2009. Los aranceles propuestos por EE.UU. (15% para la Unión Europea) siguen siendo un riesgo, pero no rigen antes de fines de enero.",
+    "Técnico: EFA cerró en US$101,6, 6,7% debajo de su máximo y apenas debajo de sus medias de 50 (102,7) y 200 ruedas (103,2), con RSI de 50: tendencia bajista suave que intenta estabilizarse. Para el largo plazo se compra de forma periódica; verificá que el CEDEAR tenga buen volumen o usá EEM como alternativa."
    ]
   },
   {
@@ -113,8 +113,8 @@
    "tag": "Estabilidad",
    "nivel": "",
    "parrafos": [
-    "Fundamental: las ONs de energéticas grandes (YPF, Pampa, Vista, TGS) pagan cupones en dólares y en las crisis argentinas suelen caer bastante menos que los bonos del Tesoro. El GD35 rinde 13,2% de TIR y el GD30 15,1% (cierre 27/11), con la curva invertida por el miedo a los pagos de 2027. Por eso el bloque sube a 26%: las tasas en dólares están altas y ayuda a mantener la cartera dentro del límite de caída.",
-    "Técnico: el GD35 rebotó cerca de 4% el viernes hasta unos US$67,7 (MEP), pero sigue debajo de los 74 de fines de octubre. Con el riesgo país todavía arriba de 900, no conviene que pase de un tercio del bloque.",
+    "Fundamental: las ONs de energéticas grandes (YPF, Pampa, Vista, TGS) pagan cupones en dólares y en las crisis argentinas suelen caer bastante menos que los bonos del Tesoro. El GD30 rinde 13,35% (cierre del 4/12, contra 15,1% una semana antes) y el GD35 cerca de 12,8% según nuestra estimación. La curva sigue invertida por el miedo a los pagos posteriores a las elecciones de 2027. Las tasas en dólares siguen altas, por eso el bloque se mantiene en 26%.",
+    "Técnico: los globales rebotaron con la baja del riesgo país a 923 (el GD35 ganó 3% solo el viernes), pero siguen debajo de los precios de fines de octubre y cerca de 18% abajo en el año. Mientras el riesgo país siga arriba de 900, el GD35 no debería pasar de un tercio del bloque.",
     "A tener en cuenta: mirá la lámina mínima de cada ON y elegí las de lámina de 1 dólar. Reinvertí siempre los cupones."
    ]
   },
@@ -124,7 +124,7 @@
    "nivel": "w",
    "parrafos": [
     "Fundamental: YPF, Vista y Pampa crecen con Vaca Muerta y mostraron buenos resultados operativos aunque sus acciones cayeron. Galicia es la que más sube si baja el riesgo país, pero los bancos sufren tasas volátiles y crédito estancado.",
-    "Técnico: rebotaron en la semana (GGAL +5% el viernes, a US$28), pero todas siguen en tendencia bajista y debajo de sus medias de 50 y 200 ruedas. YPF (US$31,9) está en sobreventa, con RSI de 23 y casi en su mínimo de 52 semanas. La tendencia sigue bajista mientras el riesgo país no vuelva debajo de 900 de forma sostenida.",
+    "Técnico: YPF (US$33,3) rebotó desde su mínimo anual de 31,45 y GGAL cerró en US$27,4, pero todas siguen en tendencia bajista y debajo de sus medias de 50 y 200 ruedas, con RSI entre 32 y 42 (Vista es la más débil). La tendencia no cambia mientras el riesgo país no se quede debajo de 900 de forma sostenida.",
     "Regla: nunca más de 7% de la cartera. Ya tenés mucha exposición a Argentina por tu sueldo y tus ahorros en pesos."
    ]
   }
@@ -141,9 +141,9 @@
    "accion": "Comprar en los aportes",
    "nivel": "g",
    "tesis": "Fabrica los chips más avanzados del mundo para Nvidia, AMD, Apple y Broadcom. Gana sin importar qué empresa diseñe los mejores chips de IA.",
-   "fundamental": "Facturó un récord en octubre, cerca de 60% más que un año antes, y proyecta crecer alrededor de 25% anual a largo plazo. Cotiza a unas 18 veces las ganancias esperadas para 2027, barato para ese crecimiento. Los aranceles nuevos que propuso EE.UU. dejaron afuera a los chips.",
-   "tecnico": "Tuvo su mejor día desde 2008 el 23/11 (+14%) y cerró la semana en US$353, pero sigue 27% debajo de su máximo y debajo de sus medias de 50 y 200 ruedas (cerca de 400–417). RSI 42: tendencia lateral. Es la idea con mejor relación entre precio y crecimiento.",
-   "riesgos": "Tensión entre China y Taiwán, inversiones enormes en fábricas y el ciclo de la industria."
+   "fundamental": "Facturó un récord en octubre, cerca de 60% más que un año antes, y proyecta crecer alrededor de 25% anual a largo plazo. Cotiza a unas 18 veces las ganancias esperadas para 2027, barato para ese crecimiento. La baja del viernes vino por las dudas sobre los ingresos de OpenAI, no por un problema de la empresa, y los aranceles propuestos por EE.UU. dejaron afuera a los chips.",
+   "tecnico": "Cerró en US$358 después de caer 4,7% el viernes: 26% debajo de su máximo y debajo de sus medias de 50 y 200 ruedas (409 y 404), con RSI de 44. Tendencia lateral. Sigue siendo la idea con mejor relación entre precio y crecimiento.",
+   "riesgos": "Tensión entre China y Taiwán, inversiones enormes en fábricas, el ciclo de la industria y una posible desaceleración del gasto en IA si sus clientes (como OpenAI) no llegan a sus metas."
   },
   {
    "tema": "Semiconductores e IA",
@@ -156,7 +156,7 @@
    "nivel": "g",
    "tesis": "Es el único fabricante de las máquinas de litografía EUV, sin las cuales no se pueden hacer los chips más avanzados. Es un monopolio de hecho.",
    "fundamental": "Hay clientes que ya quieren hacer pedidos para 2029 y 2030. La empresa aprovechó la baja para recomprar unos US$557 millones de acciones en la semana de ventas, una señal de que la ve barata. La valuación sigue exigente, pero la acompaña un crecimiento fuerte de las ganancias.",
-   "tecnico": "Cerró en US$1.326, 33% debajo de su máximo y debajo de sus medias de 50 y 200 ruedas (cerca de 1.600), con RSI de 38. Tendencia lateral con sesgo bajista: comprar en los aportes sin apurarse.",
+   "tecnico": "Cerró en US$1.323 (−3,3% el viernes), 33% debajo de su máximo y debajo de sus medias de 50 y 200 ruedas (cerca de 1.565 y 1.597), con RSI de 41. Tendencia bajista que no se profundizó: el mínimo de la semana anterior aguantó. Comprar en los aportes sin apurarse.",
    "riesgos": "Restricciones a las ventas a China, pedidos que se cortan cuando la industria frena y una valuación alta."
   },
   {
@@ -169,8 +169,8 @@
    "accion": "Comprar de a poco",
    "nivel": "w",
    "tesis": "Líder en medicamentos para obesidad y diabetes (GLP-1), uno de los mercados de mayor crecimiento de la salud.",
-   "fundamental": "En el tercer trimestre facturó US$24.400 millones, 39% más que un año antes, y ganó US$6.450 millones. Es cara (cerca de 39 veces sus ganancias) y cerca de dos tercios de sus ventas dependen de los GLP-1.",
-   "tecnico": "Es la única idea en tendencia alcista firme: US$1.392, apenas 3,5% debajo de su máximo y bien arriba de sus medias de 50 (1.287) y 200 ruedas (1.125), con RSI de 56. Soporte cerca de 1.350 y resistencia en 1.443. Repartí la compra en varios aportes. Atención al 7/12 (presentación de nuevos medicamentos) y a enero, cuando da su primera proyección para 2027.",
+   "fundamental": "En el tercer trimestre facturó US$24.400 millones, 39% más que un año antes, y subió su proyección de ventas 2026 a US$91.000–92.000 millones. Pero bajó la de ganancia por acción por US$4.200 millones de cargos por compras de empresas, y el lunes 7/12 tiene que explicar en su Innovation Day en qué va a usar la caja. Es cara (cerca de 39 veces sus ganancias) y depende mucho de los GLP-1.",
+   "tecnico": "Sigue siendo la única idea en tendencia alcista firme: US$1.424, apenas 1,3% debajo de su máximo, bien arriba de sus medias de 50 (1.310) y 200 ruedas (1.134), con RSI de 60. Sube 29% en el año. La resistencia está en 1.443; soporte cerca de 1.350. Repartí la compra en varios aportes y no la persigas antes del evento del 7/12.",
    "riesgos": "Presión sobre los precios de los medicamentos, competencia en obesidad y una valuación que no deja margen de error."
   },
   {
@@ -184,7 +184,7 @@
    "nivel": "w",
    "tesis": "Creó la cirugía robótica y lidera el mercado. Cobra por cada cirugía, así que tiene ingresos recurrentes además de vender robots.",
    "fundamental": "Factura unos US$11.600 millones al año, 20% más que un año antes, con margen operativo de 32% y sin deuda. Pero anunció rebajas de precio en instrumentos y un recorte en China que bajarían 3% a 5% el ingreso por cirugía. Cotiza a unas 51 veces sus ganancias pasadas.",
-   "tecnico": "US$430, 27% debajo de su máximo y justo sobre sus medias de 50 y 200 ruedas (427 y 426), con RSI de 50: intenta armar un piso. Por la rebaja de precios pasa de \"Comprar en los aportes\" a \"Comprar de a poco\".",
+   "tecnico": "US$422, 29% debajo de su máximo y apenas debajo de sus medias de 50 y 200 ruedas (429 y 425), con RSI de 47: sigue intentando armar un piso, sin confirmarlo. Se mantiene en \"Comprar de a poco\" por la rebaja de precios que anunció.",
    "riesgos": "Rebajas de precio que ya anunció, más competencia de Medtronic y Johnson & Johnson, y una valuación alta. El próximo dato clave son los resultados de enero. Tiene CEDEAR en BYMA."
   },
   {
@@ -198,7 +198,7 @@
    "nivel": "w",
    "tesis": "El mayor productor de uranio de Norteamérica y dueño de parte de Westinghouse. Se beneficia de más demanda de electricidad (centros de datos) y de la vuelta de la energía nuclear.",
    "fundamental": "Las ganancias caen en 2026 por problemas de producción, pero el consenso espera que se dupliquen en 2027. El precio de largo plazo del uranio marcó un récord de US$99 por libra el 17/11 y el spot está cerca de US$90: el negocio está firme, lo que se cayó es la acción.",
-   "tecnico": "Cerró en US$64, 52% debajo de su máximo y debajo de sus medias de 50 (79) y 200 ruedas (99): tendencia bajista, con RSI de 39. La caída la explican ventas de ETFs y poca liquidez, más que el precio del uranio. Es una idea a contramano: comprá en varias veces y con poco peso.",
+   "tecnico": "Cerró en US$66, 51% debajo de su máximo y debajo de sus medias de 50 (76) y 200 ruedas (98): tendencia bajista, aunque el RSI subió a 44 y se alejó del mínimo de 58. Es una idea a contramano: comprá en varias veces y con poco peso.",
    "riesgos": "Fallas en minas (como Key Lake), contratos viejos que tardan en reflejar los precios nuevos, ventas forzadas de ETFs de uranio y una valuación alta sobre las ganancias actuales. Tiene CEDEAR en BYMA."
   },
   {
@@ -212,7 +212,7 @@
    "nivel": "w",
    "tesis": "Petrolera integrada con mucho flujo de caja, dividendos y una oportunidad de largo plazo en gas natural. Equilibra la parte más especulativa del bloque.",
    "fundamental": "Es la idea más defensiva y más barata del bloque, con mucho flujo de caja y dividendos que conviene reinvertir. El sector energía es el que más sube en 2026 (cerca de 40%), así que buena parte del viento a favor ya está en el precio.",
-   "tecnico": "US$160, 14,5% debajo de su máximo, entre su media de 200 ruedas (157) y la de 50 (169), con RSI de 40: lateral. El Brent cerró cerca de US$90 y se mueve mucho por el conflicto con Irán. Conviene esperar una baja hacia la zona de 150–155 antes de comprar.",
+   "tecnico": "US$162, 13% debajo de su máximo, entre su media de 200 ruedas (157) y la de 50 (169), con RSI de 45: lateral. El Brent bajó a cerca de US$91,6 y se mueve mucho por el conflicto con Irán. Conviene esperar una baja hacia la zona de 150–157 antes de comprar.",
    "riesgos": "Caída del precio del petróleo y la transición energética a largo plazo."
   }
  ],
@@ -220,7 +220,7 @@
   {
    "ticker": "NVDA",
    "nombre": "Nvidia",
-   "motivo": "Sigue siendo la líder en chips de IA, pero no se suma por ahora: Jensen Huang volvió como CEO el 23/11, S&P puso la calificación de la empresa en revisión negativa por gobierno corporativo y Huang declara ante el Congreso el 1 y el 3 de diciembre. Se revisa cuando se aclare la situación."
+   "motivo": "Sigue siendo la líder en chips de IA, pero no se suma por ahora. En el Senado (3/12) Huang reconoció que hay chips de Nvidia que llegan de contrabando a China, el Departamento de Justicia le mandó citaciones, S&P mantiene la calificación en revisión negativa por gobierno corporativo y falta de sucesor, y la acción cayó 7,8% el viernes. Se revisa cuando se aclaren la investigación y la calificación."
   }
  ],
  "tacticas": [
@@ -236,21 +236,21 @@
     71,
     74
    ],
-   "nota": "Ya llegó al objetivo anterior (65): cerró en US$67,7 con TIR de 13,2%. Niveles nuevos para entrar en un retroceso. Es la misma apuesta a Argentina que el GD30."
+   "nota": "Rebotó con la baja del riesgo país (+3% el viernes) y está arriba de la zona: esperá un retroceso para entrar. TIR estimada cerca de 12,8%. Es la misma apuesta a Argentina que el GD30."
   },
   {
    "nombre": "GD30",
    "simbolo": null,
    "entrada": [
-    49,
-    50.5
+    50,
+    51.5
    ],
-   "stop": 47,
+   "stop": 48,
    "obj": [
-    53.5,
-    55.5
+    55,
+    57
    ],
-   "nota": "Cerca de US$51 y TIR de 15,1%: también tocó el objetivo anterior. Entre GD30 y GD35, no más de 10–15% del capital."
+   "nota": "Cerró en US$52,9 con TIR de 13,35% y ya está cerca del objetivo anterior (53,5): se suben los niveles. Esperá un retroceso a 50–51,5. Entre GD30 y GD35, no más de 10–15% del capital."
   },
   {
    "nombre": "YPF (ADR)",
@@ -264,7 +264,7 @@
     36.5,
     40
    ],
-   "nota": "En sobreventa (RSI 23) y casi en su mínimo anual: se baja la zona de entrada y el stop. Entrá solo si confirma un piso. Depende mucho del petróleo."
+   "nota": "Rebotó desde su mínimo anual (31,45) y cerró en US$33,3, apenas encima de la zona. Se mantienen los niveles: entrá solo si vuelve a la zona y aguanta el piso. Depende mucho del petróleo."
   },
   {
    "nombre": "GGAL (ADR)",
@@ -278,7 +278,7 @@
     31,
     34
    ],
-   "nota": "Rebotó a US$28, encima de la zona. Esperá un retroceso; es la que más sube si baja el riesgo país."
+   "nota": "Cerró en US$27,4, dentro de la zona de entrada. Es la que más sube si baja el riesgo país, pero sigue en tendencia bajista: respetá el stop."
   },
   {
    "nombre": "CEDEAR SPY (nivel del S&P 500)",
@@ -292,11 +292,15 @@
     7600,
     7800
    ],
-   "nota": "Debajo de la media de 200 ruedas (7.354). No perseguir el rebote: esperá un retroceso hacia 7.000–7.200."
+   "nota": "En 7.297, debajo de la media de 200 ruedas (7.367). Se mantienen los niveles: esperá un retroceso hacia 7.000–7.200."
   }
  ],
  "tacticas_aviso": "Hoy no las hagas: con aportes de unos US$59, entrar y salir cuesta cerca de 1,2% en comisiones y el stop te haría perder unos pocos dólares. Cuando tu cartera pase de US$5.000, podés destinar hasta 10% a estas operaciones.",
  "cambios": [
+  {
+   "fecha": "2026-12-06",
+   "texto": "Sin cambios en la cartera ni en las ideas: el ruido de la semana (riesgo país arriba y abajo de 1.000, baja de los chips del viernes) no cambia ninguna tesis. Se actualizaron los datos de todas las secciones. Tácticas: se suben los niveles del GD30, que rebotó a US$52,9 (TIR 13,35%); el resto se mantiene. Nvidia sigue en observación. Brokers (revisión mensual): IOL ya no muestra un mínimo por orden en su tarifario y cobra 0,05% + IVA de derecho de mercado, así que se corrigió su fila; Cocos sigue siendo la recomendación."
+  },
   {
    "fecha": "2026-11-29",
    "texto": "Cartera: SPY baja de 50% a 49% y renta fija sube de 25% a 26%. La cartera anterior daba un peor año estimado de −35,1%, apenas fuera del límite de −35%; con el cambio queda en −34,9% y el rendimiento esperado en 9,4%. Las tasas en dólares altas hacen más atractiva la renta fija. Ideas: no se cambia ninguna; Intuitive Surgical pasa a \"Comprar de a poco\" por la rebaja de precios que anunció, y se confirmó que ISRG y CCJ tienen CEDEAR. Tácticas: GD30 y GD35 llegaron a sus objetivos y se fijaron niveles nuevos; se bajaron los de YPF y se ajustaron GGAL y SPY."
@@ -308,36 +312,44 @@
  ],
  "fuentes_revision": [
   {
-   "titulo": "Ámbito: el riesgo país cayó 10% y perforó los 1.000 puntos (27/11/2026)",
-   "url": "https://www.ambito.com/finanzas/los-bonos-dolares-rebotan-sintonia-la-region-la-antesala-la-ultima-rueda-semanal-n6349980"
+   "titulo": "El Canciller: los bonos y el riesgo país aflojaron, pero el dólar sigue en máximos (05/12/2026)",
+   "url": "https://elcanciller.com/economia/los-bonos-y-el-riesgo-pais-aflojaron--pero-el-dolar-sigue-en-sus-maximos--la-deuda-de-2027-complica-el-panorama_a6b140977b2f7b319af39ed4a"
   },
   {
-   "titulo": "El Cronista: los bonos rebotaron hasta 4% y el riesgo país cayó a 960 (27/11/2026)",
-   "url": "https://www.cronista.com/finanzas-mercados/el-riesgo-pais-baja-pero-noviembre-los-devolvio-a-la-zona-de-1000-puntos-y-encendio-las-dudas-sobre-2027/"
+   "titulo": "DolarHoy: el riesgo país baja con el rebote de los bonos (04/12/2026)",
+   "url": "https://dolarhoy.com/herramientas-de-inversion/el-riesgo-pais-baja-a-970-puntos-con-el-rebote-de-los-bonos-pero-las-acciones-siguen-en-rojo-202612414180"
   },
   {
-   "titulo": "Mercados Argentina: GD35, precio y TIR al 27/11/2026",
-   "url": "https://mercadosargentina.com.ar/activos/gd35"
+   "titulo": "El Cronista: Caputo, con un colchón para 2027 de US$4.500 millones (30/11/2026)",
+   "url": "https://www.cronista.com/finanzas-mercados/baja-el-riesgo-pais-caputo-con-un-colchon-para-2027-de-us-4500-millones/"
   },
   {
-   "titulo": "AP: la mejor semana de Wall Street en más de un año (27/11/2026)",
-   "url": "https://www.post-gazette.com/business/personal-finance/stock-markets-today-november-27-2026-2KMWD23HNN7BAM2FQEDY3KOQKU/"
+   "titulo": "Perfil: Caputo dio señales de financiamiento (03/12/2026)",
+   "url": "https://www.perfil.com/economia/caputo-dio-senales-de-financiamiento-para-calmar-salidas-de-us-5.000-millones-por-semana-a2aTc3Q84XTE"
   },
   {
-   "titulo": "The Glass Desk: revisión semanal del mercado (27/11/2026)",
-   "url": "https://theglassdesk.substack.com/p/weekly-market-review-nov-27-2026"
+   "titulo": "AP: la caída de Nvidia y otras de IA borra la suba semanal de Wall Street (04/12/2026)",
+   "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
   },
   {
-   "titulo": "Trefis: ¿conviene comprar la baja de Intuitive Surgical? (18/11/2026)",
-   "url": "https://www.trefis.com/stock/isrg/articles/626127/should-you-buy-the-dip-in-intuitive-surgical-stock/2026-11-18"
+   "titulo": "Reuters vía The Standard: Wall Street cae por nuevas dudas sobre la IA (05/12/2026)",
+   "url": "https://www.thestandard.com.hk/finance/article/350520/Wall-Street-records-sharp-drop-as-Nvidia-sparks-fresh-AI-worries"
   },
   {
-   "titulo": "Discovery Alert: precio de largo plazo del uranio en US$99 (29/11/2026)",
-   "url": "https://discoveryalert.com/analysis/uranium-market-outlook-term-price-november-2026/"
+   "titulo": "NPR/OPB: cuatro conclusiones de la declaración de Jensen Huang en el Senado (03/12/2026)",
+   "url": "https://www.opb.org/article/2026/12/03/four-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony/"
   },
   {
-   "titulo": "Rankia: listado de CEDEARs y ratios (actualizado 17/11/2026)",
-   "url": "https://www.rankia.com.ar/blog/cedear/6752496-listado-ratio-conversion-cedear-argentina"
+   "titulo": "TIKR: el Innovation Day de Eli Lilly del 7/12 (04/12/2026)",
+   "url": "https://www.tikr.com/blog/eli-lilly-is-up-29-in-2026-its-december-7-innovation-day-must-explain-a-4-2-billion-deal-bill"
+  },
+  {
+   "titulo": "InvertirOnline: tarifas vigentes",
+   "url": "https://www.invertironline.com/tarifas"
+  },
+  {
+   "titulo": "Rankia: tarifario de comisiones de Cocos Capital (actualizado 13/10/2026)",
+   "url": "https://www.rankia.com.ar/blog/trading-argentina/7336870-tarifario-comisiones-cocos-capital"
   }
  ]
 }

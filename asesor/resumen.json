@@ -1,5 +1,30 @@
 [
  {
+  "fecha": "2026-12-06",
+  "titulo": "Revisión semanal: riesgo país en 923 y golpe a los chips, sin cambios en la cartera",
+  "texto": "El riesgo país pasó los 1.000 puntos en el día el martes y el jueves, pero cerró el viernes en 923 (unos 4% menos en la semana); el GD30 rinde 13,35% y el Gobierno detalló cómo pagará los US$4.370 millones del 9/1. Las reservas están en unos US$49.250 millones y el mayorista tocó un récord nominal de $1.621. En Wall Street el S&P 500 terminó la semana plano (7.297) porque el viernes cayó 1,5% por un informe de que OpenAI no llega a sus metas de ingresos, con Nvidia −7,8%. EE.UU. perdió 6.000 empleos en noviembre, la tasa a 10 años bajó a 5,01% y la Fed decide el 9/12, con una suba de 0,25 puntos descontada.",
+  "impacto": "No cambia la cartera ni las ideas: seguí comprando el bloque más alejado de su objetivo; si venís alineado, el aporte de diciembre va a ONs. Si te toca el bloque de ideas, TSMC y ASML están más baratas. En tácticas se subieron los niveles del GD30 y en la tabla de brokers se corrigió la fila de IOL (ya no figura un mínimo por orden). Nvidia sigue en observación.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "El Canciller: los bonos y el riesgo país aflojaron, pero el dólar sigue en máximos (05/12/2026)",
+    "url": "https://elcanciller.com/economia/los-bonos-y-el-riesgo-pais-aflojaron--pero-el-dolar-sigue-en-sus-maximos--la-deuda-de-2027-complica-el-panorama_a6b140977b2f7b319af39ed4a"
+   },
+   {
+    "titulo": "El Cronista: Caputo, con un colchón para 2027 de US$4.500 millones (30/11/2026)",
+    "url": "https://www.cronista.com/finanzas-mercados/baja-el-riesgo-pais-caputo-con-un-colchon-para-2027-de-us-4500-millones/"
+   },
+   {
+    "titulo": "AP: la caída de Nvidia y otras de IA borra la suba semanal de Wall Street (04/12/2026)",
+    "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+   },
+   {
+    "titulo": "NPR/OPB: cuatro conclusiones de la declaración de Jensen Huang en el Senado (03/12/2026)",
+    "url": "https://www.opb.org/article/2026/12/03/four-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony/"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-04",
   "titulo": "Riesgo país baja a 923; Wall Street cae por chips",
   "texto": "Argentina fue a contramano del mundo: el riesgo país bajó 61 puntos (-6,2%) a 923, los Globales subieron hasta 2,8% (GD35) y el Merval ganó 2,5% en pesos, con Supervielle +8,7%, Galicia +4,2% (US$27,41) e YPF +2,2% en Nueva York. El mayorista tocó otro máximo nominal en $1.621, el MEP quedó cerca de $1.659, el CCL en $1.751 y el BCRA compró US$30 millones (US$241 millones en la semana). En Wall Street el S&P 500 cayó 1,5% (7.297) y el Nasdaq 2,4%, arrastrados por Nvidia (-7,8%), Broadcom y AMD tras un informe de que OpenAI no llega a sus metas de ingresos; TSMC cedió cerca de 3% y ASML unos 4%. EE.UU. perdió 6.000 empleos en noviembre, lo que bajó la tasa a 10 años a 5,01%, y el Brent cayó 1,4% a US$91,6.",
