@@ -1,7 +1,7 @@
 {
  "riesgo_pais": {
-  "valor": 984,
-  "fecha": "2026-12-03"
+  "valor": 923,
+  "fecha": "2026-12-04"
  },
  "mep": {
   "valor": 1659.4,
@@ -111,14 +111,14 @@
    "nombre": "Vista Energy"
   },
   "BZ=F": {
-   "precio": 91.44,
-   "var_dia": -1.61,
+   "precio": 91.63,
+   "var_dia": -1.41,
    "max_52s": 118.35,
    "min_52s": 58.92,
-   "dist_max": -22.7,
+   "dist_max": -22.6,
    "sma50": 101.41,
    "sma200": 95.7,
-   "rsi": 39.6,
+   "rsi": 39.9,
    "rsi_lectura": "Neutral",
    "tendencia": "Lateral",
    "fecha": "2026-12-04",
@@ -256,7 +256,7 @@
    "nivel": "w"
   }
  ],
- "actualizado": "04/12/2026 19:38",
+ "actualizado": "06/12/2026 10:50",
  "errores": [],
  "ccl": {
   "valor": 1749.1,
