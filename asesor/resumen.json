@@ -1,5 +1,30 @@
 [
  {
+  "fecha": "2026-12-07",
+  "titulo": "Nvidia arrastra a los chips; riesgo país sube a 942",
+  "texto": "Con la plaza local a media máquina por el día no laborable (sin liquidación hasta el miércoles y feriado mañana), el riesgo país subió cerca de 2% a unos 942 puntos, los Globales cedieron alrededor de 1,5% y los ADRs bajaron en general (GGAL −1,1% a US$27,1, YPF −1,2% a US$32,9); el Merval ganó 0,3% y el MEP rondó $1.662. En Wall Street el S&P 500 cayó 1,02% a 7.223 y el Nasdaq 1,5%: Nvidia (−5,7%) demoró su balance trimestral, reconoció debilidades en sus controles contables y amplió una investigación interna sobre Huang y posibles violaciones a los controles de exportación. TSMC perdió 5,3% en Taipéi por la revisión de envíos de Nvidia en Taiwán, aunque no está señalada en la investigación. Eli Lilly informó que su retatrutide superó a Zepbound en un ensayo cara a cara (25,7% contra 20,3% de peso perdido) y la tasa a 10 años quedó en 5%, a la espera de la Fed del miércoles.",
+  "impacto": "No cambia nada: el aporte sigue según la revisión del domingo y la baja de TSMC es ruido de su cliente, no de su negocio, así que se mantiene en \"Comprar en los aportes\". GGAL sigue dentro de su zona táctica e YPF volvió a ella; Nvidia sigue en observación y la investigación refuerza no sumarla.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "A24: el riesgo país volvió a subir y las acciones argentinas operaron en baja (07/12/2026)",
+    "url": "https://www.a24.com/economia/el-riesgo-pais-volvio-subir-y-las-acciones-argentinas-operaron-mayoritariamente-baja-wall-street-n1623533"
+   },
+   {
+    "titulo": "El Argentino Diario: el riesgo país subió en un lunes de mercado a media máquina (07/12/2026)",
+    "url": "https://elargentinodiario.com.ar/zona-destacada/07/12/2026/el-riesgo-pais-subio-a-937-en-un-lunes-de-mercado-a-media-maquina/"
+   },
+   {
+    "titulo": "Motley Fool: el Nasdaq cae por la polémica en Nvidia (07/12/2026)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street"
+   },
+   {
+    "titulo": "Irish Times/FT: Nvidia cae tras demorar su informe trimestral (07/12/2026)",
+    "url": "https://www.irishtimes.com/business/2026/12/07/nvidia-shares-slide-4-before-us-markets-open-after-delay-to-quarterly-report/"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-06",
   "titulo": "Revisión semanal: riesgo país en 923 y golpe a los chips, sin cambios en la cartera",
   "texto": "El riesgo país pasó los 1.000 puntos en el día el martes y el jueves, pero cerró el viernes en 923 (unos 4% menos en la semana); el GD30 rinde 13,35% y el Gobierno detalló cómo pagará los US$4.370 millones del 9/1. Las reservas están en unos US$49.250 millones y el mayorista tocó un récord nominal de $1.621. En Wall Street el S&P 500 terminó la semana plano (7.297) porque el viernes cayó 1,5% por un informe de que OpenAI no llega a sus metas de ingresos, con Nvidia −7,8%. EE.UU. perdió 6.000 empleos en noviembre, la tasa a 10 años bajó a 5,01% y la Fed decide el 9/12, con una suba de 0,25 puntos descontada.",
