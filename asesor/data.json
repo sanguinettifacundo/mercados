@@ -111,17 +111,17 @@
    "nombre": "Vista Energy"
   },
   "BZ=F": {
-   "precio": 90.72,
-   "var_dia": 0.92,
+   "precio": 88.3,
+   "var_dia": -2.7,
    "max_52s": 118.35,
    "min_52s": 58.92,
-   "dist_max": -23.3,
-   "sma50": 100.83,
-   "sma200": 95.89,
-   "rsi": 39.3,
+   "dist_max": -25.4,
+   "sma50": 100.54,
+   "sma200": 95.98,
+   "rsi": 35.5,
    "rsi_lectura": "Neutral",
    "tendencia": "Lateral",
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "nombre": "Petróleo Brent"
   },
   "TSM": {
@@ -256,7 +256,7 @@
    "nivel": "w"
   }
  ],
- "actualizado": "08/12/2026 19:24",
+ "actualizado": "09/12/2026 03:11",
  "errores": [],
  "ccl": {
   "valor": 1749.1,
