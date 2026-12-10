@@ -1,5 +1,30 @@
 [
  {
+  "fecha": "2026-12-10",
+  "titulo": "Wall Street cae casi 3% por inflación; Argentina aguanta",
+  "texto": "El dato de inflación de EE.UU. (3,7% anual en noviembre) llegó un día después de la suba de la Fed y desató una venta generalizada: el S&P 500 cayó 2,91% a 7.047, el Nasdaq 3,03% y el Dow 3,1%, con 94% de las acciones del índice en baja. Nvidia perdió 5,5% tras presentar tarde su balance trimestral, donde advierte posibles multas por exportaciones y debilidades en sus controles internos; en cambio, TSMC informó ventas de noviembre 63,5% arriba de hace un año. La tasa a 10 años terminó en 4,92% y el Brent en US$90. En Argentina el riesgo país subió cerca de 1% a la zona de 920 puntos, el Merval subió levemente en pesos con los bancos en alza, y el MEP quedó cerca de $1.668 y el CCL en $1.772.",
+  "impacto": "No cambia nada: la caída quedó apenas debajo del umbral de 3% y ninguna tesis se rompió. El aporte del mes sigue igual y, con el S&P 500 en 7.047, el SPY entró en su zona táctica de compra (7.000–7.200); TSM y ASML siguen como compras en los aportes.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "AP vía KSL: el S&P 500 cae 2,9% por la inflación persistente (10/12/2026)",
+    "url": "https://www.ksl.com/article/news/business/the-sp-500-sinks-29-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/51650990"
+   },
+   {
+    "titulo": "Motley Fool: Nvidia cae por posibles multas en su 10-Q tardío (10/12/2026)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q/"
+   },
+   {
+    "titulo": "Noticias Argentinas: subió el riesgo país pese a versiones de recompra de bonos (10/12/2026)",
+    "url": "https://noticiasargentinas.com/economia/subio-el-riesgo-pais-pese-a-versiones-sobre-una-recompra-de-bonos_a6b1b1532326e2e861e45dd32"
+   },
+   {
+    "titulo": "Diario Neuquino: sube la Bolsa porteña pese a la caída de Wall Street (10/12/2026)",
+    "url": "https://diarioneuquino.com.ar/sube-la-bolsa-portena-pese-a-la-fuerte-caida-de-wall-street-y-el-riesgo-pais-se-mantiene-estable/"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-09",
   "titulo": "La Fed sube tasas; riesgo país vuelve arriba de 900",
   "texto": "La Fed subió la tasa 0,25 punto a 4,00%–4,25%, por unanimidad, y anticipó al menos dos subas más en 2027. Wall Street cayó cerca de 0,7% tras el anuncio pero se recuperó en la última hora: el S&P 500 cerró plano en 7.258 y el Nasdaq +0,16%, con Micron +11% y Microsoft −4%; la tasa a 10 años bajó a 4,94% y el petróleo quedó cerca de US$82. En la vuelta del mercado local tras el feriado, el riesgo país subió 13 puntos a 911 (+1,4%), pero el Merval ganó 2,3% y los ADRs terminaron mixtos (Tenaris +3,5%, Globant −3,9%, Galicia sin cambios). El MEP cerró en $1.659 y el CCL en $1.760, mientras el oficial tocó por primera vez $1.650.",
