@@ -5,7 +5,7 @@
  },
  "mep": {
   "valor": 1674.4,
-  "fecha": "2026-12-09"
+  "fecha": "2026-12-10"
  },
  "inflacion": {
   "valor": 2.2,
@@ -111,17 +111,17 @@
    "nombre": "Vista Energy"
   },
   "BZ=F": {
-   "precio": 88.13,
-   "var_dia": -2.89,
+   "precio": 89.84,
+   "var_dia": 0.16,
    "max_52s": 118.35,
    "min_52s": 58.92,
-   "dist_max": -25.5,
-   "sma50": 100.54,
-   "sma200": 95.98,
-   "rsi": 35.3,
+   "dist_max": -24.1,
+   "sma50": 100.3,
+   "sma200": 96.08,
+   "rsi": 38.0,
    "rsi_lectura": "Neutral",
    "tendencia": "Lateral",
-   "fecha": "2026-12-09",
+   "fecha": "2026-12-10",
    "nombre": "Petróleo Brent"
   },
   "TSM": {
@@ -256,10 +256,10 @@
    "nivel": "w"
   }
  ],
- "actualizado": "09/12/2026 19:24",
+ "actualizado": "10/12/2026 06:58",
  "errores": [],
  "ccl": {
   "valor": 1755.2,
-  "fecha": "2026-12-09"
+  "fecha": "2026-12-10"
  }
 }
