@@ -1,5 +1,30 @@
 [
  {
+  "fecha": "2026-12-11",
+  "titulo": "Rebote tímido en Wall Street; el petróleo se hunde 6%",
+  "texto": "Tras la venta del jueves, el S&P 500 subió 0,28% a 7.066 y el Nasdaq 1,09% (Broadcom +8,7%), aunque el índice cerró la semana con una baja cercana a 3,2%. El petróleo se desplomó: el WTI cayó casi 6% a US$77, su mínimo desde agosto, y el Brent quedó cerca de US$83; la tasa a 10 años aflojó a la zona de 4,88%. En Argentina el riesgo país subió 17 puntos a 940 (+1,8%) y los bonos cedieron hasta 1,9%, pero el Merval ganó 0,9% en pesos, con Galicia +2,1% e YPF −1,1% en Nueva York. El Tesoro renovó 91% de los vencimientos en pesos y el MEP cerró cerca de $1.661 y el CCL en $1.764.",
+  "impacto": "No cambia nada: ningún movimiento llegó a los umbrales de alerta y el aporte del mes sigue según la revisión del domingo. El SPY sigue dentro de su zona táctica (7.000–7.200); la baja del crudo pesa sobre XOM, que ya estaba en 'Esperar una baja', y sobre la táctica de YPF, que sigue apenas encima de su zona.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "Motley Fool: Broadcom sube casi 9% y rebota el Nasdaq (11/12/2026)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+   },
+   {
+    "titulo": "Yahoo Finance: Wall Street cierra la semana en baja tras la venta (11/12/2026)",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+   },
+   {
+    "titulo": "Vista Partners: resumen semanal, Fed, IA y caída del petróleo (11/12/2026)",
+    "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
+   },
+   {
+    "titulo": "Infobae: el riesgo país volvió a subir y las acciones argentinas repuntaron (11/12/2026)",
+    "url": "https://www.infobae.com/economia/2026/12/11/jornada-financiera-el-riesgo-pais-volvio-a-subir-las-acciones-argentinas-repuntaron-y-el-dolar-extendio-su-avance/"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-10",
   "titulo": "Wall Street cae casi 3% por inflación; Argentina aguanta",
   "texto": "El dato de inflación de EE.UU. (3,7% anual en noviembre) llegó un día después de la suba de la Fed y desató una venta generalizada: el S&P 500 cayó 2,91% a 7.047, el Nasdaq 3,03% y el Dow 3,1%, con 94% de las acciones del índice en baja. Nvidia perdió 5,5% tras presentar tarde su balance trimestral, donde advierte posibles multas por exportaciones y debilidades en sus controles internos; en cambio, TSMC informó ventas de noviembre 63,5% arriba de hace un año. La tasa a 10 años terminó en 4,92% y el Brent en US$90. En Argentina el riesgo país subió cerca de 1% a la zona de 920 puntos, el Merval subió levemente en pesos con los bancos en alza, y el MEP quedó cerca de $1.668 y el CCL en $1.772.",
