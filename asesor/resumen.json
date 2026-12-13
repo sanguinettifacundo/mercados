@@ -1,5 +1,34 @@
 [
  {
+  "fecha": "2026-12-13",
+  "titulo": "Revisión semanal: Wall Street pierde 3,2% y ExxonMobil llega a su zona de compra",
+  "texto": "La Fed subió la tasa a 4,00%–4,25% y la inflación de noviembre en EE.UU. dio 3,7%: el S&P 500 perdió 3,2% en la semana y cerró en 7.066, con los 11 sectores en baja. Nvidia informó investigaciones federales en su balance demorado, mientras TSMC mostró ventas récord y Eli Lilly anunció una recompra de US$30.000 millones. El petróleo se hundió (WTI US$77) por señales de un fin de la guerra con Irán. En Argentina el riesgo país subió de 923 a 940, el GD35 cerró en US$68,6 (TIR cercana a 13,1%) y Milei habló de una recompra de deuda de hasta US$30.000 millones. El INDEC publica la inflación de noviembre el martes 15/12.",
+  "impacto": "La cartera no cambia. En ideas, ExxonMobil pasa de \"Esperar una baja\" a \"Comprar de a poco\" porque llegó a la zona de 150–157. Para tu próximo aporte, comprá el bloque más alejado de su objetivo: si venís alineado, renta fija (ONs); si te toca ideas, priorizá TSMC y ASML, que están más baratas. Las tácticas mantienen sus niveles y el S&P 500 entró en la zona de entrada del SPY.",
+  "alerta": true,
+  "fuentes": [
+   {
+    "titulo": "Ámbito: riesgo país cerca de los 1.000 puntos, las señales que mira el mercado (13/12/2026)",
+    "url": "https://ambito.com/finanzas/riesgo-pais-cerca-los-1000-puntos-las-senales-que-mira-el-mercado-fin-ano-n6355324"
+   },
+   {
+    "titulo": "Banco Provincia: informe financiero, renta fija y TIR de bonos (11/12/2026)",
+    "url": "https://www.bancoprovincia.com.ar/CDN/Get/informe_financiero"
+   },
+   {
+    "titulo": "TheStreet Pro: rebote tecnológico y caída del petróleo cierran una semana dura (11/12/2026)",
+    "url": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks"
+   },
+   {
+    "titulo": "TNW: Nvidia informa investigaciones de la SEC, Justicia y Comercio en su balance demorado (10/12/2026)",
+    "url": "https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury"
+   },
+   {
+    "titulo": "Defense World: Eli Lilly anuncia una recompra de US$30.000 millones (09/12/2026)",
+    "url": "https://www.defenseworld.net/2026/12/09/eli-lilly-unveils-30-billion-buyback-as-new-obesity-drug-outshines-tirzepatide.html"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-11",
   "titulo": "Rebote tímido en Wall Street; el petróleo se hunde 6%",
   "texto": "Tras la venta del jueves, el S&P 500 subió 0,28% a 7.066 y el Nasdaq 1,09% (Broadcom +8,7%), aunque el índice cerró la semana con una baja cercana a 3,2%. El petróleo se desplomó: el WTI cayó casi 6% a US$77, su mínimo desde agosto, y el Brent quedó cerca de US$83; la tasa a 10 años aflojó a la zona de 4,88%. En Argentina el riesgo país subió 17 puntos a 940 (+1,8%) y los bonos cedieron hasta 1,9%, pero el Merval ganó 0,9% en pesos, con Galicia +2,1% e YPF −1,1% en Nueva York. El Tesoro renovó 91% de los vencimientos en pesos y el MEP cerró cerca de $1.661 y el CCL en $1.764.",
