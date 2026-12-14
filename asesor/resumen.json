@@ -1,5 +1,30 @@
 [
  {
+  "fecha": "2026-12-14",
+  "titulo": "Wall Street cae 1,2% y el riesgo país sube a 971",
+  "texto": "El S&P 500 arrancó en alza pero se dio vuelta y cerró en 6.985 (−1,15%); el Nasdaq perdió 1,18% y el Dow 1,01%, por dudas sobre el gasto en IA, debilidad de los bancos y una Fed que sigue sonando dura (el mercado ya descuenta otra suba en enero). La tasa a 10 años bajó levemente a 4,86% y el WTI quedó estable en US$77. En Argentina los bonos en dólares cayeron cerca de 1% y el riesgo país subió 27 puntos a 971, el máximo desde el 3/12, aunque el Merval ganó 1,8% e YPF subió 3,7% a US$34,19. El BCRA no compró dólares por tercer día, el CCL cerró en $1.767 y el Gobierno busca financiamiento para pagar US$4.370 millones de bonos el 9 de enero.",
+  "impacto": "No cambia nada: el aporte de este mes sigue el plan de siempre y las ideas no tuvieron noticias propias. El S&P 500 quedó apenas debajo de la zona de entrada del SPY (7.000–7.200), todavía lejos del stop de 6.800; el martes 15/12 sale la inflación de noviembre del INDEC.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "Infobae: el riesgo país volvió a acercarse a los 1.000 puntos y el BCRA no compró dólares (14/12/2026)",
+    "url": "https://www.infobae.com/economia/2026/12/14/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/"
+   },
+   {
+    "titulo": "Infobae: suben las acciones argentinas mientras caen los bonos (14/12/2026)",
+    "url": "https://www.infobae.com/economia/2026/12/14/suben-las-acciones-argentinas-mientras-caen-los-bonos-y-se-eleva-el-riesgo-pais/"
+   },
+   {
+    "titulo": "Vista Partners: resumen diario del mercado, lunes 14/12/2026",
+    "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+   },
+   {
+    "titulo": "Toledo Blade (AP): el S&P 500 cae 1,2% tras perder una suba temprana (14/12/2026)",
+    "url": "https://www.toledoblade.com/business/stock-market/2026/12/14/sp-500-drops-1-percent-after-early-gain-us-stocks-quickly-evaporates/stories/20261214098"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-13",
   "titulo": "Revisión semanal: Wall Street pierde 3,2% y ExxonMobil llega a su zona de compra",
   "texto": "La Fed subió la tasa a 4,00%–4,25% y la inflación de noviembre en EE.UU. dio 3,7%: el S&P 500 perdió 3,2% en la semana y cerró en 7.066, con los 11 sectores en baja. Nvidia informó investigaciones federales en su balance demorado, mientras TSMC mostró ventas récord y Eli Lilly anunció una recompra de US$30.000 millones. El petróleo se hundió (WTI US$77) por señales de un fin de la guerra con Irán. En Argentina el riesgo país subió de 923 a 940, el GD35 cerró en US$68,6 (TIR cercana a 13,1%) y Milei habló de una recompra de deuda de hasta US$30.000 millones. El INDEC publica la inflación de noviembre el martes 15/12.",
