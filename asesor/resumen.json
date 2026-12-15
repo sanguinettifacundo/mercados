@@ -1,5 +1,30 @@
 [
  {
+  "fecha": "2026-12-15",
+  "titulo": "Inflación de 1,5%, la más baja del año; Wall Street cae",
+  "texto": "El INDEC informó una inflación de 1,5% en noviembre (octubre había sido 2,2%), la más baja del año. El riesgo país bajó 1,4% a 957 puntos, los bonos en dólares subieron hasta 1,8%, el Merval ganó 2,9% y el BCRA compró US$101 millones; Caputo se reunió con Bessent, pero al cierre de este resumen no encontramos anuncios concretos. En EE.UU. el S&P 500 cayó 1,3% a 6.893 y el Nasdaq 0,87%, después de una inflación mayorista núcleo de 0,4%, el doble de lo esperado, que refuerza la idea de otra suba de la Fed en enero. Nvidia perdió 3,6% tras reportes de que frenó envíos de algunos chips a China, y el petróleo bajó otra vez (WTI cerca de US$76).",
+  "impacto": "No cambia nada: seguí con el aporte de siempre. ASML es la idea para mirar, porque el Congreso de EE.UU. discute limitar la venta de equipos de chips a China, pero todavía no es ley; en tácticas, el S&P 500 quedó debajo de la zona de entrada (7.000–7.200) y a 1,4% del stop de 6.800.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "Infobae (EFE): la Bolsa de Buenos Aires cierra con una suba de 2,94% (15/12/2026)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/15/la-bolsa-de-buenos-aires-cierra-con-una-subida-del-294/"
+   },
+   {
+    "titulo": "Perfil: la inflación se desaceleró en noviembre, según el INDEC (15/12/2026)",
+    "url": "https://www.perfil.com/economia/la-inflacion-se-desacelero-al-en-noviembre-y-acumulo-en-el-ano-segun-el-indec-aBQgy3Y84oXG"
+   },
+   {
+    "titulo": "The Company Chronicle: cierre de Wall Street, martes 15/12/2026",
+    "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+   },
+   {
+    "titulo": "24/7 Wall St.: ASML y el proyecto para limitar ventas de equipos a China (15/12/2026)",
+    "url": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-14",
   "titulo": "Wall Street cae 1,2% y el riesgo país sube a 971",
   "texto": "El S&P 500 arrancó en alza pero se dio vuelta y cerró en 6.985 (−1,15%); el Nasdaq perdió 1,18% y el Dow 1,01%, por dudas sobre el gasto en IA, debilidad de los bancos y una Fed que sigue sonando dura (el mercado ya descuenta otra suba en enero). La tasa a 10 años bajó levemente a 4,86% y el WTI quedó estable en US$77. En Argentina los bonos en dólares cayeron cerca de 1% y el riesgo país subió 27 puntos a 971, el máximo desde el 3/12, aunque el Merval ganó 1,8% e YPF subió 3,7% a US$34,19. El BCRA no compró dólares por tercer día, el CCL cerró en $1.767 y el Gobierno busca financiamiento para pagar US$4.370 millones de bonos el 9 de enero.",
