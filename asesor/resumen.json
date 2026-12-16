@@ -1,5 +1,30 @@
 [
  {
+  "fecha": "2026-12-16",
+  "titulo": "El riesgo país cae a 877 y rebotan los chips",
+  "texto": "El riesgo país bajó 7,5% a 877 puntos, el mínimo desde el 18/11 (la medición final del martes había sido 947), después de que el Tesoro de EE.UU. confirmara la renovación por un año del swap de US$20.000 millones y el FMI aprobara la tercera revisión, que habilita unos US$900 millones. Los bonos en dólares subieron 2% promedio, el BCRA compró US$175 millones (la mayor compra desde el 15/10) y el mayorista bajó a $1.618, aunque el Merval cedió 1,3% en pesos. En EE.UU. el S&P 500 ganó 1,17% a 6.974 y el Nasdaq 1,48%, con los chips casi 6% arriba porque, según China, Trump está dispuesto a permitir más exportaciones; Washington todavía no publicó detalles. La tasa a 10 años subió a 4,90% y el Brent rebotó 3,6% a US$86,2.",
+  "impacto": "No cambia nada: seguí con el aporte de siempre. En ideas, TSMC subía cerca de 5% a media rueda y ASML también rebotaba, ayudada porque se trabó en el Congreso el proyecto que limita la venta de equipos a China; en tácticas, el S&P 500 sigue apenas debajo de la zona de entrada (7.000–7.200), y con los bonos en alza no conviene perseguir al GD30 ni al GD35.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "Infobae: rebotan los bonos y el riesgo país cae debajo de 900 puntos (16/12/2026)",
+    "url": "https://www.infobae.com/economia/2026/12/16/los-bonos-argentinos-rebotaron-hasta-4-y-el-riesgo-pais-cayo-debajo-de-los-900-puntos-basicos/"
+   },
+   {
+    "titulo": "Dolarhoy: bonos y riesgo país en la primera rueda tras el swap (16/12/2026)",
+    "url": "https://dolarhoy.com/herramientas-de-inversion/el-riesgo-pais-perforo-los-900-puntos-y-los-bonos-suben-hasta-2-en-la-primera-rueda-tras-el-swap-2026121614240"
+   },
+   {
+    "titulo": "BNN Bloomberg (AP): Wall Street tiene su mejor día en semanas por los chips (16/12/2026)",
+    "url": "https://www.bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street/"
+   },
+   {
+    "titulo": "Ad-hoc-news: ASML y el freno al proyecto sobre equipos de chips (16/12/2026)",
+    "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/asml-rallies-as-washington-s-chip-bill-stalls-in-procedural-vote/70678700"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-15",
   "titulo": "Inflación de 1,5%, la más baja del año; Wall Street cae",
   "texto": "El INDEC informó una inflación de 1,5% en noviembre (octubre había sido 2,2%), la más baja del año. El riesgo país bajó 1,4% a 957 puntos, los bonos en dólares subieron hasta 1,8%, el Merval ganó 2,9% y el BCRA compró US$101 millones; Caputo se reunió con Bessent, pero al cierre de este resumen no encontramos anuncios concretos. En EE.UU. el S&P 500 cayó 1,3% a 6.893 y el Nasdaq 0,87%, después de una inflación mayorista núcleo de 0,4%, el doble de lo esperado, que refuerza la idea de otra suba de la Fed en enero. Nvidia perdió 3,6% tras reportes de que frenó envíos de algunos chips a China, y el petróleo bajó otra vez (WTI cerca de US$76).",
