@@ -1,5 +1,5 @@
 {
- "revision": "2026-12-13",
+ "revision": "2026-12-17",
  "proxima_revision": "2026-12-20",
  "perfil": {
   "aporte_ars": 100000,
@@ -292,11 +292,15 @@
     7600,
     7800
    ],
-   "nota": "Con la baja de la semana el S&P 500 entró en la zona de entrada (7.066). Se mantienen los niveles; el RSI de 37 está cerca de sobreventa, pero si pierde 6.800 la baja puede seguir."
+   "nota": "Saltó 3,2% el 17/12 y cerró en 7.197, en el borde superior de la zona de entrada, después de haber estado dos ruedas debajo de 7.000. Se mantienen los niveles, pero no la persigas: arriba de 7.200 esperá un retroceso, porque un rebote de un solo día no confirma el cambio de tendencia. Si pierde 6.800, salí."
   }
  ],
  "tacticas_aviso": "Hoy no las hagas: con aportes de unos US$59, entrar y salir cuesta cerca de 1,2% en comisiones y el stop te haría perder unos pocos dólares. Cuando tu cartera pase de US$5.000, podés destinar hasta 10% a estas operaciones.",
  "cambios": [
+  {
+   "fecha": "2026-12-17",
+   "texto": "Revisión por alerta: el S&P 500 subió 3,19% en el día, a 7.197, por el rebote de los chips. No cambian la cartera, las ideas ni los niveles tácticos; solo se actualiza la nota de la táctica del S&P 500, que volvió al borde superior de su zona de entrada: arriba de 7.200 conviene esperar. El riesgo país bajó a 816 puntos, pero no cruzó los 800."
+  },
   {
    "fecha": "2026-12-13",
    "texto": "Sin cambios en la cartera: la caída de la semana (Fed, inflación de EE.UU. y riesgo país en 940) es ruido de corto plazo. Ideas: no se reemplaza ninguna; ExxonMobil pasa de \"Esperar una baja\" a \"Comprar de a poco\" porque llegó a la zona de 150–157 que esperábamos. Eli Lilly suma la recompra de US$30.000 millones y la suba del dividendo. Nvidia sigue en observación tras las investigaciones que informó en su balance. Tácticas: se mantienen todos los niveles; el S&P 500 entró en su zona de entrada. Se corrige la TIR del GD30: con el cálculo de Banco Provincia ronda 16,5%, por encima del 13,35% citado la semana pasada."

@@ -1,5 +1,30 @@
 [
  {
+  "fecha": "2026-12-17",
+  "titulo": "El S&P 500 salta 3,2% y el riesgo país baja a 816",
+  "texto": "El S&P 500 subió 3,19% a 7.197 y el Nasdaq 4,14%, con un fuerte rebote de los chips: Nvidia ganó cerca de 12% por reportes de que Anthropic negocia un préstamo de US$17.000 millones para comprarle chips. Después del cierre, Micron superó lo esperado pero caía cerca de 5%, la tasa a 10 años subió a casi 5% y el Brent avanzó 4% a US$89,7 por ataques a petroleros en Medio Oriente. En Argentina el riesgo país bajó 7% a 816 puntos, el mínimo desde el 2/11, los bonos en dólares subieron 2,1% promedio, YPF ganó 6,7% y el Merval 3,6%. Las reservas treparon a US$51.574 millones con el desembolso del FMI, y el mayorista cerró casi sin cambios en $1.619.",
+  "impacto": "Hay alerta por el tamaño de la suba del S&P 500, pero tu plan no cambia: seguí con el aporte de siempre y no lo adelantes por un día bueno. En ideas, TSMC ganó 7,1% tras anunciar una fábrica de US$22.600 millones en Texas y no encontramos noticias que cambien ninguna tesis; en tácticas, el S&P 500 volvió a la zona de entrada (7.000–7.200), aunque justo en el borde de arriba.",
+  "alerta": true,
+  "fuentes": [
+   {
+    "titulo": "WPTF (AP): el S&P 500 sube 3,2% con las acciones de IA (17/12/2026)",
+    "url": "https://www.wptf.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/"
+   },
+   {
+    "titulo": "Infobae: el riesgo país cayó 7% y quedó cerca de los 800 puntos (17/12/2026)",
+    "url": "https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/"
+   },
+   {
+    "titulo": "The Motley Fool: Nvidia salta por la demanda de chips de IA (17/12/2026)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
+   },
+   {
+    "titulo": "Around Prague: por qué subió TSMC (17/12/2026)",
+    "url": "https://aroundprague.cz/en/news/us/why-is-tsmc-stock-up-today-shares-jump-6-47-to-354-98-as-chip-stocks-rally-on-u"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-16",
   "titulo": "El riesgo país cae a 877 y rebotan los chips",
   "texto": "El riesgo país bajó 7,5% a 877 puntos, el mínimo desde el 18/11 (la medición final del martes había sido 947), después de que el Tesoro de EE.UU. confirmara la renovación por un año del swap de US$20.000 millones y el FMI aprobara la tercera revisión, que habilita unos US$900 millones. Los bonos en dólares subieron 2% promedio, el BCRA compró US$175 millones (la mayor compra desde el 15/10) y el mayorista bajó a $1.618, aunque el Merval cedió 1,3% en pesos. En EE.UU. el S&P 500 ganó 1,17% a 6.974 y el Nasdaq 1,48%, con los chips casi 6% arriba porque, según China, Trump está dispuesto a permitir más exportaciones; Washington todavía no publicó detalles. La tasa a 10 años subió a 4,90% y el Brent rebotó 3,6% a US$86,2.",
