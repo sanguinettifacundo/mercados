@@ -1,5 +1,30 @@
 [
  {
+  "fecha": "2026-12-18",
+  "titulo": "El riesgo país perfora los 800 y Wall Street sube 1,5%",
+  "texto": "El riesgo país quedó en 798 puntos hacia el final de la rueda (−2,2%, con un mínimo de 788), el nivel más bajo desde fines de octubre, y acumuló una baja de 15% en la semana con el respaldo de EE.UU. y el desembolso del FMI. Los bonos en dólares siguieron subiendo (AL41 +1,3%, AL35 +1,1%), el Merval ganó entre 1,8% y 2,7% según la hora del corte y los ADRs cerraron todos en alza, con Galicia +4,1%. El oficial subió a $1.650, el mayorista a $1.625 y el MEP a $1.656. En EE.UU., en un día de vencimiento trimestral de opciones, el S&P 500 ganó 1,5% a cerca de 7.300 y el Nasdaq 1,9%, aunque Micron cayó entre 6% y 8% por una proyección floja de memorias; la tasa a 10 años siguió cerca de 4,98% y el Brent bajaba cerca de 1% desde US$89,7.",
+  "impacto": "Hay alerta porque el riesgo país cruzó los 800 puntos, pero es una buena noticia y tu plan no cambia: seguí con el aporte de siempre. En tácticas, el S&P 500 superó la zona de entrada (7.000–7.200), así que conviene esperar un retroceso, y el GD30 y el GD35 quedaron todavía más lejos de sus zonas, así que no los persigas. En ideas no encontramos noticias que cambien ninguna tesis; ASML recibió recortes de precio objetivo de BofA, UBS y Wells Fargo, que igual mantienen la recomendación de compra.",
+  "alerta": true,
+  "fuentes": [
+   {
+    "titulo": "Río Negro: el riesgo país perfora los 800 puntos y el oficial cierra en $1.650 (18/12/2026)",
+    "url": "https://www.rionegro.com.ar/economia/riesgo-pais-y-dolar-hoy-el-indicador-perfora-los-800-puntos-y-el-oficial-cierra-en-1-650-4841703/"
+   },
+   {
+    "titulo": "Ámbito: el riesgo país perfora los 800 puntos con otro buen día para los bonos (18/12/2026)",
+    "url": "https://www.ambito.com/finanzas/el-riesgo-pais-rebota-cerca-los-820-puntos-y-los-bonos-dolares-operan-mixtos-n6357391"
+   },
+   {
+    "titulo": "Finexus: rebote amplio en el día de vencimiento de opciones (18/12/2026)",
+    "url": "https://api.finexus.net/api/news/earnings/139701/html"
+   },
+   {
+    "titulo": "TokenPost: ASML y los recortes de precio objetivo (18/12/2026)",
+    "url": "https://www.tokenpost.com/news/investing/78012"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-17",
   "titulo": "El S&P 500 salta 3,2% y el riesgo país baja a 816",
   "texto": "El S&P 500 subió 3,19% a 7.197 y el Nasdaq 4,14%, con un fuerte rebote de los chips: Nvidia ganó cerca de 12% por reportes de que Anthropic negocia un préstamo de US$17.000 millones para comprarle chips. Después del cierre, Micron superó lo esperado pero caía cerca de 5%, la tasa a 10 años subió a casi 5% y el Brent avanzó 4% a US$89,7 por ataques a petroleros en Medio Oriente. En Argentina el riesgo país bajó 7% a 816 puntos, el mínimo desde el 2/11, los bonos en dólares subieron 2,1% promedio, YPF ganó 6,7% y el Merval 3,6%. Las reservas treparon a US$51.574 millones con el desembolso del FMI, y el mayorista cerró casi sin cambios en $1.619.",

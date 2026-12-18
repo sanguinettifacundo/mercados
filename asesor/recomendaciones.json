@@ -1,5 +1,5 @@
 {
- "revision": "2026-12-17",
+ "revision": "2026-12-18",
  "proxima_revision": "2026-12-20",
  "perfil": {
   "aporte_ars": 100000,
@@ -236,7 +236,7 @@
     71,
     74
    ],
-   "nota": "Cerró en US$68,6 (TIR cercana a 13,1%), todavía arriba de la zona: se mantienen los niveles y se espera un retroceso. Es la misma apuesta a Argentina que el GD30."
+   "nota": "El 18/12 el riesgo país perforó los 800 puntos (798 hacia el cierre) y los bonos siguieron subiendo, así que el GD35 quedó todavía más arriba de la zona de entrada. Se mantienen los niveles hasta la revisión del domingo: no lo persigas y esperá un retroceso. Es la misma apuesta a Argentina que el GD30."
   },
   {
    "nombre": "GD30",
@@ -250,7 +250,7 @@
     55,
     57
    ],
-   "nota": "Ronda US$52,9 (TIR de 16,5% según Banco Provincia). Se mantienen los niveles: esperá un retroceso a 50–51,5. Entre GD30 y GD35, no más de 10–15% del capital."
+   "nota": "Con el riesgo país debajo de 800 desde el 18/12, el GD30 se alejó más de la zona de 50–51,5. Se mantienen los niveles hasta la revisión del domingo: no lo persigas y esperá un retroceso. Entre GD30 y GD35, no más de 10–15% del capital."
   },
   {
    "nombre": "YPF (ADR)",
@@ -297,6 +297,10 @@
  ],
  "tacticas_aviso": "Hoy no las hagas: con aportes de unos US$59, entrar y salir cuesta cerca de 1,2% en comisiones y el stop te haría perder unos pocos dólares. Cuando tu cartera pase de US$5.000, podés destinar hasta 10% a estas operaciones.",
  "cambios": [
+  {
+   "fecha": "2026-12-18",
+   "texto": "Revisión por alerta: el riesgo país cruzó los 800 puntos (798 hacia el cierre, mínimo de 788), con una baja de 15% en la semana. Es una buena noticia y no cambian la cartera, las ideas ni los niveles tácticos; solo se actualizan las notas del GD30 y el GD35, que quedaron más lejos de sus zonas de entrada: no conviene perseguirlos. Los niveles de los bonos se revisan el domingo."
+  },
   {
    "fecha": "2026-12-17",
    "texto": "Revisión por alerta: el S&P 500 subió 3,19% en el día, a 7.197, por el rebote de los chips. No cambian la cartera, las ideas ni los niveles tácticos; solo se actualiza la nota de la táctica del S&P 500, que volvió al borde superior de su zona de entrada: arriba de 7.200 conviene esperar. El riesgo país bajó a 816 puntos, pero no cruzó los 800."
