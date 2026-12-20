@@ -1,11 +1,11 @@
 {
  "riesgo_pais": {
-  "valor": 816,
-  "fecha": "2026-12-17"
+  "valor": 805,
+  "fecha": "2026-12-18"
  },
  "mep": {
   "valor": 1661.3,
-  "fecha": "2026-12-18"
+  "fecha": "2026-12-20"
  },
  "inflacion": {
   "valor": 1.5,
@@ -111,14 +111,14 @@
    "nombre": "Vista Energy"
   },
   "BZ=F": {
-   "precio": 88.23,
-   "var_dia": -1.59,
+   "precio": 87.8,
+   "var_dia": -2.07,
    "max_52s": 118.35,
-   "min_52s": 59.82,
-   "dist_max": -25.4,
-   "sma50": 98.44,
+   "min_52s": 59.96,
+   "dist_max": -25.8,
+   "sma50": 98.43,
    "sma200": 96.32,
-   "rsi": 42.9,
+   "rsi": 42.2,
    "rsi_lectura": "Neutral",
    "tendencia": "Lateral",
    "fecha": "2026-12-18",
@@ -214,13 +214,13 @@
    "nombre": "YPF (ADR)",
    "precio": 36.12,
    "entrada": [
-    31.5,
-    33
+    33.5,
+    35
    ],
-   "stop": 29.5,
+   "stop": 31,
    "obj": [
-    36.5,
-    40
+    39,
+    42
    ],
    "estado": "Encima de la zona: esperar",
    "nivel": "w"
@@ -229,16 +229,16 @@
    "nombre": "GGAL (ADR)",
    "precio": 32.0,
    "entrada": [
-    26,
-    27.5
+    29,
+    30.5
    ],
-   "stop": 24,
+   "stop": 27,
    "obj": [
-    31,
-    34
+    34,
+    37
    ],
-   "estado": "Llegó al objetivo 1",
-   "nivel": "g"
+   "estado": "Encima de la zona: esperar",
+   "nivel": "w"
   },
   {
    "nombre": "CEDEAR SPY (nivel del S&P 500)",
@@ -256,10 +256,10 @@
    "nivel": "w"
   }
  ],
- "actualizado": "18/12/2026 21:54",
+ "actualizado": "20/12/2026 10:50",
  "errores": [],
  "ccl": {
   "valor": 1748.2,
-  "fecha": "2026-12-18"
+  "fecha": "2026-12-20"
  }
 }
