@@ -1,5 +1,5 @@
 {
- "revision": "2026-12-20",
+ "revision": "2026-12-21",
  "proxima_revision": "2026-12-27",
  "perfil": {
   "aporte_ars": 100000,
@@ -297,6 +297,10 @@
  ],
  "tacticas_aviso": "Hoy no las hagas: con aportes de unos US$59, entrar y salir cuesta cerca de 1,2% en comisiones y el stop te haría perder unos pocos dólares. Cuando tu cartera pase de US$5.000, podés destinar hasta 10% a estas operaciones.",
  "cambios": [
+  {
+   "fecha": "2026-12-21",
+   "texto": "Revisión por alerta: el riesgo país volvió a cruzar los 800 puntos y cerró en 791 (−1,7%), tras la activación de unos US$1.800 millones del swap con China para los pagos de enero. Es una buena noticia y no cambian la cartera, las ideas ni los niveles tácticos: los bonos y los ADRs siguen lejos de sus zonas de entrada, así que no conviene perseguirlos. Los niveles se revisan el domingo."
+  },
   {
    "fecha": "2026-12-20",
    "texto": "Sin cambios en la cartera ni en las ideas: la semana fue de rebote (riesgo país de 971 a 805, S&P 500 +3,3%) y ninguna tesis se rompió. Se actualizaron los datos de todas las secciones; las acciones de las ideas no cambian. Eli Lilly bajó a su menor precio en siete semanas por toma de ganancias, sin noticias que cambien la tesis. Nvidia sigue en observación. Tácticas: se suben los niveles del GD35 (entrada 68–70), el GD30 (51,5–53), YPF (33,5–35) y GGAL (29–30,5), que superaron sus zonas o llegaron al objetivo; el S&P 500 mantiene los suyos. Brokers: no toca revisión este mes hasta el 3/1."

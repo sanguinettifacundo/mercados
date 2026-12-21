@@ -1,5 +1,30 @@
 [
  {
+  "fecha": "2026-12-21",
+  "titulo": "El riesgo país cierra en 791 tras activarse el swap chino",
+  "texto": "El riesgo país bajó de 805 a 791 puntos (−1,7%) y volvió a cerrar debajo de 800, después de que el BCRA confirmara el uso de cerca de US$1.800 millones del swap con China para pagar los vencimientos de enero. Los globales subieron hasta 1% (GD30 +0,9%, GD46 +1%), el Merval llegó a ganar 2,2% y los ADRs subieron en bloque, con YPF y Pampa cerca de 2%. El MEP cerró en $1.673 y el CCL en $1.762, mientras el blue pasó los $1.700. En EE.UU. el S&P 500 sumó 0,7% a 7.349 (cuarta suba seguida) y el Nasdaq 0,5%, con la tasa a 10 años en 5% y el Brent cerca de US$90,7.",
+  "impacto": "Hay alerta porque el riesgo país cruzó los 800 puntos, pero es una buena noticia y tu plan no cambia: seguí con el aporte de siempre. En tácticas, el S&P 500, YPF y GGAL siguen arriba de sus zonas de entrada, así que conviene esperar; en las ideas no encontramos noticias que cambien ninguna tesis.",
+  "alerta": true,
+  "fuentes": [
+   {
+    "titulo": "FM Luzu: cierre de mercados, riesgo país en 791 puntos (21/12/2026)",
+    "url": "https://fmluzu.com.ar/cierre-mercados-riesgo-pais-791-puntos-21-diciembre/"
+   },
+   {
+    "titulo": "Río Negro: el riesgo país perfora los 800 puntos y el oficial cotiza a $1.655 (21/12/2026)",
+    "url": "https://www.rionegro.com.ar/economia/riesgo-pais-y-dolar-hoy-el-indicador-perfora-los-800-puntos-y-el-oficial-cotiza-a-1-655-4843904/"
+   },
+   {
+    "titulo": "Comercio y Justicia: el riesgo país baja y el Merval rebota tras la activación del swap con China (21/12/2026)",
+    "url": "https://comercioyjusticia.info/lo-ultimo/el-riesgo-pais-baja-a-793-puntos-y-el-merval-rebota-tras-confirmar-el-bcra-la-activacion-del-swap-con-china/"
+   },
+   {
+    "titulo": "Yahoo Finance (AP): cómo cerraron los índices de EE.UU. el lunes 21/12/2026",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-20",
   "titulo": "Revisión semanal: el riesgo país baja a 805 y Wall Street rebota 3,3%",
   "texto": "Semana de buenas noticias para Argentina: EE.UU. renovó el swap de US$20.000 millones, el FMI aprobó la tercera revisión (unos US$900 millones) y la inflación de noviembre fue 1,5%, la más baja del año. El riesgo país bajó de 971 a 805, los globales subieron hasta 5,2% (GD35 en US$71,7, TIR 12,2%) y el Merval cerca de 8% en dólares. En EE.UU. el S&P 500 ganó 3,3% a 7.301 y el Nasdaq 5,5%, con el rebote de los chips, aunque la tasa a 10 años sigue cerca de 5% y la Fed insiste con más subas. El Banco de Japón subió su tasa a 1,5% y el petróleo rebotó a la zona de US$88–90.",
