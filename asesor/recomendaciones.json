@@ -1,5 +1,5 @@
 {
- "revision": "2026-12-21",
+ "revision": "2026-12-22",
  "proxima_revision": "2026-12-27",
  "perfil": {
   "aporte_ars": 100000,
@@ -152,11 +152,11 @@
    "nombre": "ASML",
    "peso": 1,
    "cedear": "Sí",
-   "accion": "Comprar en los aportes",
-   "nivel": "g",
+   "accion": "Esperar",
+   "nivel": "w",
    "tesis": "Es el único fabricante de las máquinas de litografía EUV, sin las cuales no se pueden hacer los chips más avanzados. Es un monopolio de hecho.",
-   "fundamental": "El proyecto de ley MATCH, que limitaría las ventas y el servicio de equipos en China, se trabó en el Congreso de EE.UU. y el gobierno holandés presiona en contra. Wells Fargo la eligió entre sus favoritas para 2027 y planea subir 30% su capacidad de EUV y DUV el año que viene. Cotiza a unas 21–23 veces las ganancias esperadas; presenta resultados el 27/1.",
-   "tecnico": "Subió a US$1.434 (RSI 56), 28% debajo de su máximo: recuperó casi hasta su media de 50 ruedas (1.467), pero sigue debajo de la de 200 (1.591), así que la tendencia de fondo es bajista. Superar 1.470 sería una buena señal; soporte en 1.300. Comprar en los aportes sin apurarse.",
+   "fundamental": "El Congreso de EE.UU. aprobó por unanimidad en el Senado y 331 a 0 en Diputados la ley que incluye la MATCH, que niega licencias para vender equipos de litografía DUV de inmersión a fabricantes chinos y para darles servicio; ahora la tiene que firmar Trump. China es cerca de 20% de sus ventas y los analistas estiman que hasta la mitad de ese negocio podría verse afectado. ASML dijo que la votación no cambia sus operaciones de inmediato y mantiene el plan de subir 30% su capacidad de DUV en 2027; los gobiernos holandés y europeo la critican. Cotiza a unas 21 veces las ganancias esperadas; presenta resultados el 27/1, donde debería cuantificar el impacto.",
+   "tecnico": "Cayó cerca de 4,5%, a la zona de US$1.345, debajo de sus medias de 50 (1.460) y 200 ruedas (1.592): la tendencia de fondo sigue bajista. Soporte en 1.300. Esperar a ver si Trump firma la ley y cuánto le cuesta antes de volver a comprar.",
    "riesgos": "Restricciones a las ventas a China (como la ley MATCH), pedidos que se cortan cuando la industria frena y una valuación alta."
   },
   {
@@ -297,6 +297,10 @@
  ],
  "tacticas_aviso": "Hoy no las hagas: con aportes de unos US$59, entrar y salir cuesta cerca de 1,2% en comisiones y el stop te haría perder unos pocos dólares. Cuando tu cartera pase de US$5.000, podés destinar hasta 10% a estas operaciones.",
  "cambios": [
+  {
+   "fecha": "2026-12-22",
+   "texto": "Revisión por alerta: el Congreso de EE.UU. aprobó la ley de controles a China que incluye la MATCH (restringe la venta y el servicio de equipos DUV a fabricantes chinos) y la envió a Trump; ASML cayó cerca de 4,5%. Como la ley afecta parte de su negocio en China (cerca de 20% de sus ventas), ASML pasa de \"Comprar en los aportes\" a \"Esperar\": no se compra con aportes nuevos, pero no se vende y mantiene su peso de 1%. Se revisa el domingo o con sus resultados del 27/1. El resto de la cartera, las ideas y las tácticas no cambian."
+  },
   {
    "fecha": "2026-12-21",
    "texto": "Revisión por alerta: el riesgo país volvió a cruzar los 800 puntos y cerró en 791 (−1,7%), tras la activación de unos US$1.800 millones del swap con China para los pagos de enero. Es una buena noticia y no cambian la cartera, las ideas ni los niveles tácticos: los bonos y los ADRs siguen lejos de sus zonas de entrada, así que no conviene perseguirlos. Los niveles se revisan el domingo."

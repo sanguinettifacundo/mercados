@@ -1,5 +1,30 @@
 [
  {
+  "fecha": "2026-12-22",
+  "titulo": "Ley MATCH aprobada: chips en baja, ASML pasa a esperar",
+  "texto": "El Congreso de EE.UU. aprobó la ley de controles de exportación a China (incluye la ley MATCH, que restringe la venta y el servicio de equipos DUV) y la envió a Trump: el índice de semiconductores cayó 4,6%, ASML cerca de 4,5%, TSMC 3,5% y Nvidia 4,6%. El S&P 500 cortó su racha y cerró en 7.318 (−0,4%), el Nasdaq perdió 1,1%, la tasa a 10 años quedó en 5% y el Brent subió más de 3%, a la zona de US$91. En Argentina el riesgo país rebotó a unos 788 puntos (+0,4%) tras cinco bajas, con bonos casi sin cambios, el Merval subiendo entre 1% y 1,7% a máximos desde octubre y YPF ganando cerca de 3%. El MEP cerró en $1.666 y el CCL en $1.756.",
+  "impacto": "Hay alerta por ASML: la ley que antes estaba trabada ahora es casi un hecho y le pega a parte de su negocio en China (cerca de 20% de sus ventas), así que pasa a \"Esperar\": no le pongas plata nueva por ahora y no vendas lo que tenés. El resto del plan no cambia: seguí con tu aporte, TSMC sigue siendo la prioridad de las ideas y las tácticas siguen arriba de sus zonas de entrada.",
+  "alerta": true,
+  "fuentes": [
+   {
+    "titulo": "Yahoo Finance (AP): cómo cerraron los índices de EE.UU. el martes 22/12/2026",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
+   },
+   {
+    "titulo": "Benzinga: por qué cae ASML tras la votación de la ley MATCH (22/12/2026)",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64366690/asml-warns-us-chip-restrictions-could-accelerate-chinas-push-for-alternatives"
+   },
+   {
+    "titulo": "Rosario Finanzas: el riesgo país sube por primera vez en una semana (22/12/2026)",
+    "url": "https://rosariofinanzas.ar/noticias/el-riesgo-pais-sube-por-primera-vez-en-una-semana-pero-el-merval-en-dolares-toca-maximos-desde-octubre"
+   },
+   {
+    "titulo": "Río Negro: riesgo país y dólar hoy, 22/12/2026",
+    "url": "https://www.rionegro.com.ar/economia/riesgo-pais-y-dolar-hoy-el-indicador-opera-en-792-puntos-y-el-oficial-cotiza-a-1-655-4845108/"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-21",
   "titulo": "El riesgo país cierra en 791 tras activarse el swap chino",
   "texto": "El riesgo país bajó de 805 a 791 puntos (−1,7%) y volvió a cerrar debajo de 800, después de que el BCRA confirmara el uso de cerca de US$1.800 millones del swap con China para pagar los vencimientos de enero. Los globales subieron hasta 1% (GD30 +0,9%, GD46 +1%), el Merval llegó a ganar 2,2% y los ADRs subieron en bloque, con YPF y Pampa cerca de 2%. El MEP cerró en $1.673 y el CCL en $1.762, mientras el blue pasó los $1.700. En EE.UU. el S&P 500 sumó 0,7% a 7.349 (cuarta suba seguida) y el Nasdaq 0,5%, con la tasa a 10 años en 5% y el Brent cerca de US$90,7.",
