@@ -1,5 +1,26 @@
 [
  {
+  "fecha": "2026-12-23",
+  "titulo": "Wall Street rebota con la tecnología; riesgo país estable en 792",
+  "texto": "El S&P 500 subió 0,8% a 7.378 y el Nasdaq 1,1%, con Nvidia ganando 4,4% en un rebote de las tecnológicas tras la caída del martes; la tasa a 10 años quedó en 5,03% y el petróleo WTI cayó 3,5%, a US$81,4. Trump mostró reparos a firmar la ley de controles de exportación de chips a China, que sigue sin promulgarse. En Argentina el riesgo país cerró en 792 puntos (−1), los globales subieron levemente (GD30 +0,3%) y el Merval cortó cuatro subas seguidas con una baja de 0,3%, con YPF perdiendo cerca de 2%. El MEP rondó los $1.665–1.674 y el CCL los $1.761, después de que Milei detallara US$120.000 millones de recursos para enfrentar la volatilidad de 2027.",
+  "impacto": "No cambia nada: seguí con tu aporte mensual y TSMC como prioridad de las ideas; ASML sigue en \"Esperar\" hasta que se defina la ley. Las tácticas de YPF y GGAL siguen arriba de sus zonas de entrada. Ojo que el jueves Wall Street opera media rueda y el viernes está cerrado por Navidad.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "Yahoo Finance: Wall Street sube con el rebote tecnológico (23/12/2026)",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+   },
+   {
+    "titulo": "Rosario Finanzas: el Merval corta racha de subas y el riesgo país sigue cerca de 800 (23/12/2026)",
+    "url": "https://rosariofinanzas.ar/noticias/msci-merval-corta-racha-de-subas-y-riesgo-pais-se-mantiene-cerca-de-800-puntos"
+   },
+   {
+    "titulo": "Río Negro: dólar y riesgo país tras el anuncio de Milei para 2027 (23/12/2026)",
+    "url": "https://www.rionegro.com.ar/economia/dolar-y-riesgo-pais-hoy-como-reacciona-el-mercado-tras-los-us120-000-millones-que-anuncio-javier-milei-para-2027-4846753/"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-22",
   "titulo": "Ley MATCH aprobada: chips en baja, ASML pasa a esperar",
   "texto": "El Congreso de EE.UU. aprobó la ley de controles de exportación a China (incluye la ley MATCH, que restringe la venta y el servicio de equipos DUV) y la envió a Trump: el índice de semiconductores cayó 4,6%, ASML cerca de 4,5%, TSMC 3,5% y Nvidia 4,6%. El S&P 500 cortó su racha y cerró en 7.318 (−0,4%), el Nasdaq perdió 1,1%, la tasa a 10 años quedó en 5% y el Brent subió más de 3%, a la zona de US$91. En Argentina el riesgo país rebotó a unos 788 puntos (+0,4%) tras cinco bajas, con bonos casi sin cambios, el Merval subiendo entre 1% y 1,7% a máximos desde octubre y YPF ganando cerca de 3%. El MEP cerró en $1.666 y el CCL en $1.756.",
