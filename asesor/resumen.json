@@ -1,5 +1,26 @@
 [
  {
+  "fecha": "2026-12-24",
+  "titulo": "Media rueda navideña: Wall Street sube y riesgo país quieto",
+  "texto": "En una sesión corta por Nochebuena, el S&P 500 subió 0,7% a 7.431, el Nasdaq 0,6% y el Dow 0,9%, impulsados por las grandes tecnológicas y la extensión por seis meses de la tregua comercial entre EE.UU. y China; Nvidia ganó 0,7%, aunque los semiconductores cierran la semana con una baja de 4,4% y sigue sin firmarse la ley de controles de exportación de chips. En Argentina el mercado operó hasta las 15 sin liquidación: el riesgo país quedó estable en torno a 792–794 puntos, los bonos se movieron dispares y el Merval en dólares subió 0,5%, con YPF +0,9%. El MEP rondó los $1.660 y el CCL los $1.762.",
+  "impacto": "No cambia nada: seguí con tu aporte mensual, TSMC como prioridad de las ideas y ASML en \"Esperar\" hasta que se defina la ley de chips. Las tácticas de YPF, GGAL y SPY siguen arriba de sus zonas de entrada; el viernes no hay mercado y se vuelve a operar el lunes 28.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "Spokesman-Review (Reuters): Wall Street cierra en alza en Nochebuena (24/12/2026)",
+    "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+   },
+   {
+    "titulo": "Ámbito: ADRs dispares en la víspera navideña y riesgo país cerca de 800 (24/12/2026)",
+    "url": "https://www.ambito.com/finanzas/los-adrs-operan-dispares-la-vispera-navidena-y-el-riesgo-pais-se-acerca-los-800-puntos-n6359478"
+   },
+   {
+    "titulo": "Blog del Contador: dólar y riesgo país en Nochebuena (24/12/2026)",
+    "url": "https://blogdelcontador.com.ar/dolar-hoy-nochebuena-24-diciembre-2026-blue-1705-riesgo-pais-794/"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-23",
   "titulo": "Wall Street rebota con la tecnología; riesgo país estable en 792",
   "texto": "El S&P 500 subió 0,8% a 7.378 y el Nasdaq 1,1%, con Nvidia ganando 4,4% en un rebote de las tecnológicas tras la caída del martes; la tasa a 10 años quedó en 5,03% y el petróleo WTI cayó 3,5%, a US$81,4. Trump mostró reparos a firmar la ley de controles de exportación de chips a China, que sigue sin promulgarse. En Argentina el riesgo país cerró en 792 puntos (−1), los globales subieron levemente (GD30 +0,3%) y el Merval cortó cuatro subas seguidas con una baja de 0,3%, con YPF perdiendo cerca de 2%. El MEP rondó los $1.665–1.674 y el CCL los $1.761, después de que Milei detallara US$120.000 millones de recursos para enfrentar la volatilidad de 2027.",
