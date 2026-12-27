@@ -1,11 +1,11 @@
 {
  "riesgo_pais": {
   "valor": 791,
-  "fecha": "2026-12-24"
+  "fecha": "2026-12-25"
  },
  "mep": {
   "valor": 1928.8,
-  "fecha": "2026-12-25"
+  "fecha": "2026-12-27"
  },
  "inflacion": {
   "valor": 1.5,
@@ -244,22 +244,22 @@
    "nombre": "CEDEAR SPY (nivel del S&P 500)",
    "precio": 7430.93,
    "entrada": [
-    7000,
-    7200
+    7250,
+    7400
    ],
-   "stop": 6800,
+   "stop": 7000,
    "obj": [
-    7600,
-    7800
+    7800,
+    8000
    ],
    "estado": "Encima de la zona: esperar",
    "nivel": "w"
   }
  ],
- "actualizado": "25/12/2026 22:47",
+ "actualizado": "27/12/2026 10:45",
  "errores": [],
  "ccl": {
   "valor": 1751.3,
-  "fecha": "2026-12-25"
+  "fecha": "2026-12-27"
  }
 }
