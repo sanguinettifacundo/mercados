@@ -1,5 +1,38 @@
 [
  {
+  "fecha": "2026-12-27",
+  "titulo": "Revisión semanal: semana corta, riesgo país en 791 y la ley de chips a la firma",
+  "texto": "Semana de Navidad con poco volumen. En Argentina el riesgo país bajó de 805 a 791 tras el uso de unos US$1.800 millones del swap con China; los globales casi no se movieron (GD35 en US$72,6, GD30 en US$55,9) y el pago de US$4.400 millones del 9/1 tiene cubiertos cerca de dos tercios con swap, FMI y CAF. En EE.UU. el S&P 500 subió 1,8% a 7.431 y recuperó sus medias, pero los chips cayeron 4,4% porque Trump dijo que firmará la ley de controles de exportación a China. La tasa a 10 años pasó a 5,04% y el mercado espera otra suba de la Fed en enero; el Brent quedó en US$90,8.",
+  "impacto": "No cambian la cartera ni las ideas. En tu próximo aporte comprá el bloque más alejado de su objetivo: si es renta fija, ONs antes que el GD35; si es ideas, TSMC sigue primera y ASML queda sin compras nuevas hasta que se conozca el costo de la ley. En tácticas se subió la zona de entrada del S&P 500 a 7.250–7.400; el resto de los niveles no cambia.",
+  "alerta": false,
+  "fuentes": [
+   {
+    "titulo": "The Company Chronicle: resumen de la semana de Navidad en Wall Street (26/12/2026)",
+    "url": "https://thecompanychronicle.com/story/weekend-brief-december-26-2026"
+   },
+   {
+    "titulo": "QUE.com: Wall Street suma su segunda semana en alza antes de la pelea por la ley de chips (26/12/2026)",
+    "url": "https://que.com/boxing-day-quiet-monday-test-wall-street-carries-a-second-weekly-gain-into-the-chip-bill-fight/"
+   },
+   {
+    "titulo": "ABC News: Trump dice que firmará la ley de controles de exportación de chips (24/12/2026)",
+    "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+   },
+   {
+    "titulo": "NL Times: la ley de chips podría recortar hasta 10% los ingresos de ASML (25/12/2026)",
+    "url": "https://nltimes.nl/2026/12/25/us-president-trump-sign-chip-export-law-cut-asml-revenue-10"
+   },
+   {
+    "titulo": "Riesgo País Hoy: cierre del 24/12/2026, bonos y dólar",
+    "url": "https://riesgopaishoy.com/"
+   },
+   {
+    "titulo": "Bloomberg Línea: Caputo suma dólares para enero con el swap chino (21/12/2026)",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/caputo-suma-dolares-para-enero-y-apela-al-swap-con-china-para-cerrar-el-programa-financiero-2027/"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-24",
   "titulo": "Media rueda navideña: Wall Street sube y riesgo país quieto",
   "texto": "En una sesión corta por Nochebuena, el S&P 500 subió 0,7% a 7.431, el Nasdaq 0,6% y el Dow 0,9%, impulsados por las grandes tecnológicas y la extensión por seis meses de la tregua comercial entre EE.UU. y China; Nvidia ganó 0,7%, aunque los semiconductores cierran la semana con una baja de 4,4% y sigue sin firmarse la ley de controles de exportación de chips. En Argentina el mercado operó hasta las 15 sin liquidación: el riesgo país quedó estable en torno a 792–794 puntos, los bonos se movieron dispares y el Merval en dólares subió 0,5%, con YPF +0,9%. El MEP rondó los $1.660 y el CCL los $1.762.",
