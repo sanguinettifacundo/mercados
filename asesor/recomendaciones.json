@@ -1,5 +1,5 @@
 {
- "revision": "2026-12-27",
+ "revision": "2026-12-29",
  "proxima_revision": "2027-01-03",
  "perfil": {
   "aporte_ars": 100000,
@@ -297,6 +297,10 @@
  ],
  "tacticas_aviso": "Hoy no las hagas: con aportes de unos US$59, entrar y salir cuesta cerca de 1,2% en comisiones y el stop te haría perder unos pocos dólares. Cuando tu cartera pase de US$5.000, podés destinar hasta 10% a estas operaciones.",
  "cambios": [
+  {
+   "fecha": "2026-12-29",
+   "texto": "Revisión por alerta: el riesgo país volvió a cruzar los 800 puntos, esta vez hacia arriba (803, +7 en el día, tercera suba seguida), en un día de bajas leves en bonos (−0,2%) y sin compras del BCRA. Es un movimiento chico y el pago del 9/1 sigue cubierto (se sumaron préstamos de Fonplata y CAF), así que no cambian la cartera, las ideas ni los niveles tácticos. Los niveles de los bonos se revisan el domingo 3/1."
+  },
   {
    "fecha": "2026-12-27",
    "texto": "Sin cambios en la cartera ni en las ideas: fue una semana corta y sin noticias que rompan alguna tesis (riesgo país de 805 a 791, S&P 500 +1,8%). Se actualizaron los datos de todas las secciones. ASML sigue sin compras nuevas, ahora que Trump dijo que firmará la ley de chips (su acción queda como \"Esperar una baja\"); TSMC sigue como prioridad del bloque. Intuitive Surgical superó su media de 50 ruedas y ExxonMobil la de 200, mejoras que esperábamos, sin cambio de acción. Nvidia sigue en observación. Tácticas: se suben los niveles del S&P 500 (entrada 7.250–7.400, stop 7.000, objetivos 7.800 y 8.000) porque recuperó sus medias; el resto se mantiene. Brokers: se revisan el domingo 3/1."

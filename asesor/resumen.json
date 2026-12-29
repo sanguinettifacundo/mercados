@@ -1,5 +1,30 @@
 [
   {
+    "fecha": "2026-12-29",
+    "titulo": "El riesgo país vuelve arriba de 800 y Wall Street afloja",
+    "texto": "El riesgo país subió 7 puntos a 803 en su tercera suba seguida, con bonares y globales bajando en promedio 0,2%; el Merval quedó casi plano (−0,1%) y el BCRA sumó tres ruedas sin comprar dólares. Caputo anunció préstamos de Fonplata y CAF por US$250 millones cada uno para reforzar el pago del 9/1. En EE.UU. el S&P 500 cayó 0,3% a 7.393 y el Nasdaq 0,6%, con la tasa a 10 años en 5,06% y chips en baja (Nvidia −1,6%, Micron −4,5%); el Brent siguió cerca de US$90.",
+    "impacto": "Cruzar 800 hacia arriba por 3 puntos no cambia la cartera, las ideas ni los niveles: el pago de enero sigue cubierto y seguís con tu aporte mensual como siempre. El S&P 500 entró en la zona de entrada de la táctica del SPY (7.250–7.400); YPF y GGAL siguen arriba de las suyas.",
+    "alerta": true,
+    "fuentes": [
+      {
+        "titulo": "Noticias Argentinas: el riesgo país volvió a superar los 800 puntos y el BCRA sumó tres ruedas sin comprar (29/12/2026)",
+        "url": "https://noticiasargentinas.com/economia/el-riesgo-pais-volvio-a-superar-los-800-puntos-y-el-banco-central-sumo-tres-ruedas-sin-comprar-dolares_a6b34293b99ba6b32902c91ca"
+      },
+      {
+        "titulo": "Infobae: el riesgo país sube por tercer día y vuelve a superar los 800 puntos (29/12/2026)",
+        "url": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-de-argentina-sube-por-tercer-dia-consecutivo-y-vuelve-a-superar-los-800-puntos/"
+      },
+      {
+        "titulo": "AP / Yahoo Finance: cómo cerraron los índices de EE.UU. el martes 29/12/2026",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+      },
+      {
+        "titulo": "Eurasia Business News: suben las tasas y caen las acciones de IA (29/12/2026)",
+        "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"
+      }
+    ]
+  },
+  {
     "fecha": "2026-12-28",
     "titulo": "Ataque de EE.UU. a Cuba enfría mercados; ley de chips sin firma",
     "texto": "Wall Street cerró con bajas leves tras el ataque de EE.UU. a instalaciones militares en La Habana: el S&P 500 perdió 0,2% a 7.419 y el Nasdaq 0,4%, con la tasa a 10 años quieta en 5,04% y el WTI cerca de US$80. Trump dijo que dejará que la ley de controles de exportación de chips a China entre en vigencia el 1/1 sin su firma; ASML bajó en Europa, pero el índice de semiconductores terminó +0,8% y Nvidia quedó plana. En Argentina el riesgo país subió 5 puntos a 795, el Merval cayó 1,1% y los bonos bajaron poco (GD30 −0,6%, GD35 −0,1%); el MEP quedó en $1.659 y el CCL en $1.753.",
