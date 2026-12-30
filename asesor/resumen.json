@@ -1,5 +1,30 @@
 [
   {
+    "fecha": "2026-12-30",
+    "titulo": "Actas de la Fed pesan en Wall Street; riesgo país en 801",
+    "texto": "Las actas de la Fed mostraron que casi todos sus miembros ven probables más subas de tasas en 2027 (el mercado le da 85% a una suba en enero) y Wall Street cayó por tercera rueda: el S&P 500 bajó 0,8% a 7.331, el Nasdaq 0,8% y el Dow 1%, con Nvidia −2,5%, la tasa a 10 años en 5,06% y el WTI cerca de US$77. ASML anotó un contrato de unos €6.500 millones de SK Hynix por máquinas DUV; en la última rueda del año en Buenos Aires el riesgo país bajó 2 puntos a 801, el Merval cedió 0,4% y los ADRs cayeron hasta 1,4% (YPF a US$37,6); el MEP cerró cerca de $1.652 y el CCL en $1.745.",
+    "impacto": "No cambia nada: seguí con tu aporte mensual y con las ideas como están (TSMC primero, ASML en \"Esperar una baja\"). El S&P 500 sigue dentro de la zona de entrada de la táctica del SPY (7.250–7.400), lejos del stop de 7.000; YPF y GGAL siguen arriba de las suyas.",
+    "alerta": false,
+    "fuentes": [
+      {
+        "titulo": "AP / Yahoo Finance: cómo cerraron los índices de EE.UU. el miércoles 30/12/2026",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+      },
+      {
+        "titulo": "Yahoo Finance: Wall Street cae con las actas de la Fed (30/12/2026)",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      },
+      {
+        "titulo": "Río Negro: el riesgo país baja a 801 puntos en la última rueda del año (30/12/2026)",
+        "url": "https://www.rionegro.com.ar/economia/riesgo-pais-y-dolar-hoy-el-indice-baja-a-801-puntos-en-la-ultima-rueda-del-ano-4854043/"
+      },
+      {
+        "titulo": "Perfil: el Merval cae en la última rueda del año y el riesgo país sigue arriba de 800 (30/12/2026)",
+        "url": "https://www.perfil.com/economia/el-merval-cae-05-en-la-ultima-rueda-bursatil-del-ano-y-el-riesgo-pais-se-mantiene-por-encima-de-los-800-puntos-aDENj7T5NC2X"
+      }
+    ]
+  },
+  {
     "fecha": "2026-12-29",
     "titulo": "El riesgo país vuelve arriba de 800 y Wall Street afloja",
     "texto": "El riesgo país subió 7 puntos a 803 en su tercera suba seguida, con bonares y globales bajando en promedio 0,2%; el Merval quedó casi plano (−0,1%) y el BCRA sumó tres ruedas sin comprar dólares. Caputo anunció préstamos de Fonplata y CAF por US$250 millones cada uno para reforzar el pago del 9/1. En EE.UU. el S&P 500 cayó 0,3% a 7.393 y el Nasdaq 0,6%, con la tasa a 10 años en 5,06% y chips en baja (Nvidia −1,6%, Micron −4,5%); el Brent siguió cerca de US$90.",
