@@ -1,5 +1,30 @@
 [
   {
+    "fecha": "2026-12-31",
+    "titulo": "Wall Street cierra 2026 en baja; petróleo salta 7%",
+    "texto": "En la última rueda del año el S&P 500 cayó 0,9% a 7.266 (cuarta baja seguida), el Nasdaq 1% y el Dow 0,9%; así 2026 cerró con subas de 6,1%, 5,4% y 3%, el peor año del S&P desde 2022. El Brent saltó 7% a unos US$90 por temor a ataques de EE.UU. a Irán, y el cobre subió 10% antes del arancel de 15% al cobre refinado que rige desde el 1/1; en ese contexto ExxonMobil ganó 1,2% y Nvidia cedió 1,3%. El mercado argentino estuvo cerrado: el riesgo país termina el año alrededor de 800 puntos (unos 250 más que a fin de 2025) y la operatoria local vuelve el lunes 4/1.",
+    "impacto": "No cambia nada: en enero seguí con tu aporte mensual y las ideas como están (TSMC primero, ASML en \"Esperar una baja\"). El S&P 500 sigue dentro de la zona de entrada de la táctica del SPY (7.250–7.400), todavía lejos del stop de 7.000.",
+    "alerta": false,
+    "fuentes": [
+      {
+        "titulo": "AP / Yahoo Finance: cómo cerraron los índices de EE.UU. el jueves 31/12/2026",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+      },
+      {
+        "titulo": "StockTitan: el mercado en vivo el 31/12/2026",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+      },
+      {
+        "titulo": "Motley Fool: caen los índices con el salto del petróleo y los aranceles al cobre (31/12/2026)",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+      },
+      {
+        "titulo": "Comercio y Justicia: en 2026 el riesgo país subió 250 puntos y los activos argentinos cerraron en baja",
+        "url": "https://comercioyjusticia.info/economia/mercados-2026-el-riesgo-pais-subio-250-puntos-y-los-activos-argentinos-cerraron-en-baja/"
+      }
+    ]
+  },
+  {
     "fecha": "2026-12-30",
     "titulo": "Actas de la Fed pesan en Wall Street; riesgo país en 801",
     "texto": "Las actas de la Fed mostraron que casi todos sus miembros ven probables más subas de tasas en 2027 (el mercado le da 85% a una suba en enero) y Wall Street cayó por tercera rueda: el S&P 500 bajó 0,8% a 7.331, el Nasdaq 0,8% y el Dow 1%, con Nvidia −2,5%, la tasa a 10 años en 5,06% y el WTI cerca de US$77. ASML anotó un contrato de unos €6.500 millones de SK Hynix por máquinas DUV; en la última rueda del año en Buenos Aires el riesgo país bajó 2 puntos a 801, el Merval cedió 0,4% y los ADRs cayeron hasta 1,4% (YPF a US$37,6); el MEP cerró cerca de $1.652 y el CCL en $1.745.",
